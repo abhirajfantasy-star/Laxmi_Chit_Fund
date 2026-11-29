@@ -19,7 +19,7 @@
    "total": 31
   },
   "updated": "",
-  "updated_iso": "2026-11-28T21:38:25Z"
+  "updated_iso": "2026-11-29T02:55:54Z"
  },
  "standings": [
   {
@@ -146,7 +146,7 @@
      "gw": 12,
      "net": 20,
      "total": 766,
-     "orank": 55274,
+     "orank": 55399,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -302,7 +302,7 @@
      "gw": 12,
      "net": 20,
      "total": 750,
-     "orank": 138127,
+     "orank": 138436,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -482,7 +482,7 @@
      "gw": 12,
      "net": 25,
      "total": 744,
-     "orank": 182025,
+     "orank": 182403,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -678,7 +678,7 @@
      "gw": 12,
      "net": 21,
      "total": 736,
-     "orank": 258819,
+     "orank": 259353,
      "chip": null,
      "cap_pts": 0,
      "cap": "Isak",
@@ -899,7 +899,7 @@
      "gw": 12,
      "net": 18,
      "total": 729,
-     "orank": 354028,
+     "orank": 354705,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -1095,7 +1095,7 @@
      "gw": 12,
      "net": 27,
      "total": 728,
-     "orank": 364374,
+     "orank": 365061,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -1307,7 +1307,7 @@
      "gw": 12,
      "net": 7,
      "total": 717,
-     "orank": 545920,
+     "orank": 546909,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -1523,7 +1523,7 @@
      "gw": 12,
      "net": 28,
      "total": 714,
-     "orank": 593453,
+     "orank": 594531,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -1708,7 +1708,7 @@
      "gw": 12,
      "net": 23,
      "total": 711,
-     "orank": 658359,
+     "orank": 659518,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -1909,7 +1909,7 @@
      "gw": 12,
      "net": 5,
      "total": 709,
-     "orank": 695757,
+     "orank": 696970,
      "chip": null,
      "cap_pts": 0,
      "cap": "Wirtz",
@@ -2101,7 +2101,7 @@
      "gw": 12,
      "net": 30,
      "total": 707,
-     "orank": 740037,
+     "orank": 741313,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -2286,7 +2286,7 @@
      "gw": 12,
      "net": 10,
      "total": 704,
-     "orank": 826160,
+     "orank": 827558,
      "chip": null,
      "cap_pts": 0,
      "cap": "Wirtz",
@@ -2297,7 +2297,7 @@
     "seasons": 8,
     "best_finish": 1320699,
     "best_season": "2020/21",
-    "overall_rank": 827557,
+    "overall_rank": 827558,
     "region": "India",
     "past": [
      {
@@ -2456,7 +2456,7 @@
      "gw": 12,
      "net": 29,
      "total": 703,
-     "orank": 838668,
+     "orank": 840055,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -2467,7 +2467,7 @@
     "seasons": 5,
     "best_finish": 273503,
     "best_season": "2024/25",
-    "overall_rank": 840054,
+    "overall_rank": 840055,
     "region": "India",
     "past": [
      {
@@ -2626,7 +2626,7 @@
      "gw": 12,
      "net": 24,
      "total": 702,
-     "orank": 863044,
+     "orank": 864410,
      "chip": null,
      "cap_pts": 14,
      "cap": "Calvert-Lewin",
@@ -2637,7 +2637,7 @@
     "seasons": 10,
     "best_finish": 30971,
     "best_season": "2018/19",
-    "overall_rank": 864409,
+    "overall_rank": 864410,
     "region": "India",
     "past": [
      {
@@ -2817,7 +2817,7 @@
      "gw": 12,
      "net": 3,
      "total": 695,
-     "orank": 1058214,
+     "orank": 1059880,
      "chip": null,
      "cap_pts": 0,
      "cap": "Isak",
@@ -2973,7 +2973,7 @@
      "gw": 12,
      "net": 23,
      "total": 694,
-     "orank": 1073763,
+     "orank": 1075430,
      "chip": null,
      "cap_pts": 8,
      "cap": "B.Fernandes",
@@ -3169,7 +3169,7 @@
      "gw": 12,
      "net": 17,
      "total": 692,
-     "orank": 1131169,
+     "orank": 1132954,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -3375,11 +3375,11 @@
      "gw": 12,
      "net": 6,
      "total": 688,
-     "orank": 1238631,
+     "orank": 1240459,
      "chip": null,
      "cap_pts": 0,
      "cap": "Haaland",
-     "bench": 22
+     "bench": 24
     }
    ],
    "career": {
@@ -3585,7 +3585,7 @@
      "gw": 12,
      "net": 16,
      "total": 687,
-     "orank": 1275091,
+     "orank": 1276928,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -3802,7 +3802,7 @@
      "gw": 12,
      "net": 13,
      "total": 679,
-     "orank": 1538459,
+     "orank": 1540568,
      "chip": null,
      "cap_pts": 0,
      "cap": "Haaland",
@@ -3813,7 +3813,7 @@
     "seasons": 11,
     "best_finish": 81907,
     "best_season": "2020/21",
-    "overall_rank": 1540569,
+    "overall_rank": 1540568,
     "region": "India",
     "past": [
      {
@@ -4002,7 +4002,7 @@
      "gw": 12,
      "net": 12,
      "total": 676,
-     "orank": 1638773,
+     "orank": 1640909,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -4013,7 +4013,7 @@
     "seasons": 5,
     "best_finish": 117338,
     "best_season": "2025/26",
-    "overall_rank": 1640911,
+    "overall_rank": 1640909,
     "region": "India",
     "past": [
      {
@@ -4167,7 +4167,7 @@
      "gw": 12,
      "net": 29,
      "total": 666,
-     "orank": 2020108,
+     "orank": 2022511,
      "chip": null,
      "cap_pts": 16,
      "cap": "Muharemović",
@@ -4178,7 +4178,7 @@
     "seasons": 10,
     "best_finish": 15136,
     "best_season": "2021/22",
-    "overall_rank": 2022516,
+    "overall_rank": 2022511,
     "region": "India",
     "past": [
      {
@@ -4363,7 +4363,7 @@
      "gw": 12,
      "net": 12,
      "total": 661,
-     "orank": 2239285,
+     "orank": 2241719,
      "chip": null,
      "cap_pts": 0,
      "cap": "Wirtz",
@@ -4374,7 +4374,7 @@
     "seasons": 15,
     "best_finish": 27153,
     "best_season": "2022/23",
-    "overall_rank": 2241724,
+    "overall_rank": 2241719,
     "region": "India",
     "past": [
      {
@@ -4564,7 +4564,7 @@
      "gw": 12,
      "net": 8,
      "total": 661,
-     "orank": 2239285,
+     "orank": 2241719,
      "chip": null,
      "cap_pts": 0,
      "cap": "Isak",
@@ -4575,7 +4575,7 @@
     "seasons": 6,
     "best_finish": 8917,
     "best_season": "2021/22",
-    "overall_rank": 2241724,
+    "overall_rank": 2241719,
     "region": "India",
     "past": [
      {
@@ -4739,7 +4739,7 @@
      "gw": 12,
      "net": 21,
      "total": 659,
-     "orank": 2313820,
+     "orank": 2316239,
      "chip": null,
      "cap_pts": 4,
      "cap": "Palmer",
@@ -4750,7 +4750,7 @@
     "seasons": 15,
     "best_finish": 37120,
     "best_season": "2014/15",
-    "overall_rank": 2316244,
+    "overall_rank": 2316239,
     "region": "India",
     "past": [
      {
@@ -4960,7 +4960,7 @@
      "gw": 12,
      "net": 15,
      "total": 657,
-     "orank": 2404076,
+     "orank": 2406600,
      "chip": null,
      "cap_pts": 0,
      "cap": "Haaland",
@@ -4971,7 +4971,7 @@
     "seasons": 6,
     "best_finish": 1615102,
     "best_season": "2024/25",
-    "overall_rank": 2406605,
+    "overall_rank": 2406600,
     "region": "India",
     "past": [
      {
@@ -5136,7 +5136,7 @@
      "gw": 12,
      "net": 13,
      "total": 648,
-     "orank": 2804702,
+     "orank": 2807250,
      "chip": null,
      "cap_pts": 8,
      "cap": "B.Fernandes",
@@ -5147,7 +5147,7 @@
     "seasons": 7,
     "best_finish": 453230,
     "best_season": "2019/20",
-    "overall_rank": 2807255,
+    "overall_rank": 2807250,
     "region": "India",
     "past": [
      {
@@ -5317,7 +5317,7 @@
      "gw": 12,
      "net": 6,
      "total": 638,
-     "orank": 3299384,
+     "orank": 3301948,
      "chip": null,
      "cap_pts": 4,
      "cap": "N.Jackson",
@@ -5328,7 +5328,7 @@
     "seasons": 6,
     "best_finish": 31543,
     "best_season": "2022/23",
-    "overall_rank": 3301953,
+    "overall_rank": 3301948,
     "region": "USA",
     "past": [
      {
@@ -5492,7 +5492,7 @@
      "gw": 12,
      "net": 24,
      "total": 616,
-     "orank": 4428001,
+     "orank": 4430193,
      "chip": "bboost",
      "cap_pts": 6,
      "cap": "Okafor",
@@ -5503,7 +5503,7 @@
     "seasons": 5,
     "best_finish": 676529,
     "best_season": "2025/26",
-    "overall_rank": 4430203,
+    "overall_rank": 4430193,
     "region": "England",
     "past": [
      {
@@ -5657,7 +5657,7 @@
      "gw": 12,
      "net": 8,
      "total": 578,
-     "orank": 6339835,
+     "orank": 6341458,
      "chip": null,
      "cap_pts": 0,
      "cap": "Haaland",
@@ -5668,7 +5668,7 @@
     "seasons": 1,
     "best_finish": 4884220,
     "best_season": "2025/26",
-    "overall_rank": 6341476,
+    "overall_rank": 6341457,
     "region": "India",
     "past": [
      {
@@ -5806,7 +5806,7 @@
      "gw": 12,
      "net": 0,
      "total": 510,
-     "orank": 8765428,
+     "orank": 8765989,
      "chip": null,
      "cap_pts": 0,
      "cap": "João Pedro",
@@ -5817,7 +5817,7 @@
     "seasons": 0,
     "best_finish": null,
     "best_season": null,
-    "overall_rank": 8766012,
+    "overall_rank": 8765986,
     "region": "USA",
     "past": []
    },
