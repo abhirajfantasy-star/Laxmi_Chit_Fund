@@ -8,9 +8,9 @@
   "expected": 31,
   "my_id": 427154,
   "gw": 13,
-  "next_gw": 14,
-  "live": null,
-  "next_deadline": "2026-12-05T11:00:00Z",
+  "next_gw": 15,
+  "live": 14,
+  "next_deadline": "2026-12-12T13:30:00Z",
   "started": true,
   "captain_week": {
    "player": "Haaland",
@@ -19,17 +19,17 @@
    "total": 31
   },
   "updated": "",
-  "updated_iso": "2026-12-05T10:28:19Z"
+  "updated_iso": "2026-12-05T20:16:11Z"
  },
  "standings": [
   {
    "rank": 1,
-   "last_rank": 2,
+   "last_rank": 1,
    "id": 5340498,
    "team": "Old Reijnders Nagar",
    "name": "Sid Shaurya",
-   "total": 855,
-   "event_total": 67,
+   "total": 912,
+   "event_total": 57,
    "prize": "₹30,000",
    "series": [
     {
@@ -161,13 +161,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 2
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 855,
+     "orank": 47961,
+     "chip": "freehit",
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 7,
     "best_finish": 189374,
     "best_season": "2024/25",
-    "overall_rank": 47961,
+    "overall_rank": 18598,
     "region": "India",
     "past": [
      {
@@ -209,18 +219,235 @@
    },
    "chips_used": [
     "3xc",
+    "freehit",
     "wildcard"
    ]
   },
   {
    "rank": 2,
-   "last_rank": 1,
+   "last_rank": 5,
+   "id": 3942416,
+   "team": "115 FC",
+   "name": "Abhay Rawat",
+   "total": 887,
+   "event_total": 72,
+   "prize": "₹20,000",
+   "series": [
+    {
+     "gw": 1,
+     "net": 74,
+     "total": 74,
+     "orank": 279827,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 19
+    },
+    {
+     "gw": 2,
+     "net": 126,
+     "total": 200,
+     "orank": 9553,
+     "chip": "bboost",
+     "cap_pts": 46,
+     "cap": "B.Fernandes",
+     "bench": 0
+    },
+    {
+     "gw": 3,
+     "net": 63,
+     "total": 263,
+     "orank": 2897,
+     "chip": "freehit",
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 11
+    },
+    {
+     "gw": 4,
+     "net": 81,
+     "total": 344,
+     "orank": 10250,
+     "chip": "wildcard",
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 18
+    },
+    {
+     "gw": 5,
+     "net": 51,
+     "total": 395,
+     "orank": 14101,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 23
+    },
+    {
+     "gw": 6,
+     "net": 79,
+     "total": 474,
+     "orank": 8570,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Palmer",
+     "bench": 13
+    },
+    {
+     "gw": 7,
+     "net": 62,
+     "total": 536,
+     "orank": 30899,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 10
+    },
+    {
+     "gw": 8,
+     "net": 40,
+     "total": 576,
+     "orank": 68206,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Rogers",
+     "bench": 13
+    },
+    {
+     "gw": 9,
+     "net": 59,
+     "total": 635,
+     "orank": 85916,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 19
+    },
+    {
+     "gw": 10,
+     "net": 44,
+     "total": 679,
+     "orank": 286307,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Rogers",
+     "bench": 17
+    },
+    {
+     "gw": 11,
+     "net": 32,
+     "total": 711,
+     "orank": 362893,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 13
+    },
+    {
+     "gw": 12,
+     "net": 61,
+     "total": 772,
+     "orank": 261691,
+     "chip": null,
+     "cap_pts": 14,
+     "cap": "Calvert-Lewin",
+     "bench": 16
+    },
+    {
+     "gw": 13,
+     "net": 47,
+     "total": 819,
+     "orank": 295350,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 12
+    },
+    {
+     "gw": 14,
+     "net": -4,
+     "total": 815,
+     "orank": 295350,
+     "chip": null,
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 9,
+    "best_finish": 38561,
+    "best_season": "2018/19",
+    "overall_rank": 79446,
+    "region": "India",
+    "past": [
+     {
+      "s": "2016/17",
+      "pts": 968,
+      "rank": 4201938
+     },
+     {
+      "s": "2017/18",
+      "pts": 2144,
+      "rank": 290938
+     },
+     {
+      "s": "2018/19",
+      "pts": 2323,
+      "rank": 38561
+     },
+     {
+      "s": "2019/20",
+      "pts": 2301,
+      "rank": 48338
+     },
+     {
+      "s": "2020/21",
+      "pts": 2345,
+      "rank": 206478
+     },
+     {
+      "s": "2021/22",
+      "pts": 2472,
+      "rank": 151367
+     },
+     {
+      "s": "2022/23",
+      "pts": 2342,
+      "rank": 1115546
+     },
+     {
+      "s": "2023/24",
+      "pts": 2297,
+      "rank": 1066957
+     },
+     {
+      "s": "2024/25",
+      "pts": 2378,
+      "rank": 735395
+     },
+     {
+      "s": "2025/26",
+      "pts": 2217,
+      "rank": 726260
+     }
+    ]
+   },
+   "chips_used": [
+    "bboost",
+    "freehit",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 3,
+   "last_rank": 2,
    "id": 5419891,
    "team": "Onside Offside",
    "name": "Ajith Thomas Kuthukatt George",
-   "total": 850,
-   "event_total": 46,
-   "prize": "₹20,000",
+   "total": 879,
+   "event_total": 29,
+   "prize": "₹12,500",
    "series": [
     {
      "gw": 1,
@@ -351,13 +578,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 13
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 850,
+     "orank": 63547,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "Barnes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 2,
     "best_finish": 545267,
     "best_season": "2025/26",
-    "overall_rank": 63547,
+    "overall_rank": 112924,
     "region": "England",
     "past": [
      {
@@ -379,244 +616,13 @@
    ]
   },
   {
-   "rank": 3,
-   "last_rank": 3,
-   "id": 1086057,
-   "team": "ShakeNBake",
-   "name": "Arshaq Razack",
-   "total": 828,
-   "event_total": 54,
-   "prize": "₹12,500",
-   "series": [
-    {
-     "gw": 1,
-     "net": 64,
-     "total": 64,
-     "orank": 1142767,
-     "chip": "bboost",
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 0
-    },
-    {
-     "gw": 2,
-     "net": 105,
-     "total": 169,
-     "orank": 525349,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 3,
-     "net": 60,
-     "total": 229,
-     "orank": 314091,
-     "chip": "3xc",
-     "cap_pts": 27,
-     "cap": "Haaland",
-     "bench": 10
-    },
-    {
-     "gw": 4,
-     "net": 76,
-     "total": 305,
-     "orank": 549095,
-     "chip": null,
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 32
-    },
-    {
-     "gw": 5,
-     "net": 46,
-     "total": 351,
-     "orank": 706165,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 20
-    },
-    {
-     "gw": 6,
-     "net": 62,
-     "total": 413,
-     "orank": 946821,
-     "chip": "wildcard",
-     "cap_pts": 16,
-     "cap": "Palmer",
-     "bench": 3
-    },
-    {
-     "gw": 7,
-     "net": 73,
-     "total": 486,
-     "orank": 781035,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
-     "gw": 8,
-     "net": 55,
-     "total": 541,
-     "orank": 551161,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
-     "gw": 9,
-     "net": 67,
-     "total": 608,
-     "orank": 376194,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
-     "gw": 10,
-     "net": 65,
-     "total": 673,
-     "orank": 373106,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Isak",
-     "bench": 11
-    },
-    {
-     "gw": 11,
-     "net": 42,
-     "total": 715,
-     "orank": 301573,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 6
-    },
-    {
-     "gw": 12,
-     "net": 59,
-     "total": 774,
-     "orank": 232439,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Isak",
-     "bench": 7
-    },
-    {
-     "gw": 13,
-     "net": 54,
-     "total": 828,
-     "orank": 197813,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 2
-    }
-   ],
-   "career": {
-    "seasons": 15,
-    "best_finish": 6474,
-    "best_season": "2025/26",
-    "overall_rank": 197814,
-    "region": "India",
-    "past": [
-     {
-      "s": "2011/12",
-      "pts": 1573,
-      "rank": 1748106
-     },
-     {
-      "s": "2012/13",
-      "pts": 1696,
-      "rank": 1454033
-     },
-     {
-      "s": "2013/14",
-      "pts": 2058,
-      "rank": 812184
-     },
-     {
-      "s": "2014/15",
-      "pts": 1698,
-      "rank": 1633820
-     },
-     {
-      "s": "2015/16",
-      "pts": 2025,
-      "rank": 520183
-     },
-     {
-      "s": "2016/17",
-      "pts": 2203,
-      "rank": 64978
-     },
-     {
-      "s": "2017/18",
-      "pts": 2179,
-      "rank": 176058
-     },
-     {
-      "s": "2018/19",
-      "pts": 2037,
-      "rank": 1456048
-     },
-     {
-      "s": "2019/20",
-      "pts": 2237,
-      "rank": 168365
-     },
-     {
-      "s": "2020/21",
-      "pts": 2206,
-      "rank": 870005
-     },
-     {
-      "s": "2021/22",
-      "pts": 2444,
-      "rank": 204027
-     },
-     {
-      "s": "2022/23",
-      "pts": 2592,
-      "rank": 16642
-     },
-     {
-      "s": "2023/24",
-      "pts": 1746,
-      "rank": 7819582
-     },
-     {
-      "s": "2024/25",
-      "pts": 2380,
-      "rank": 714717
-     },
-     {
-      "s": "2025/26",
-      "pts": 2409,
-      "rank": 6474
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "bboost",
-    "wildcard"
-   ]
-  },
-  {
    "rank": 4,
    "last_rank": 4,
    "id": 5008941,
    "team": "Pole Calmer �",
    "name": "Ashwin Jose",
-   "total": 821,
-   "event_total": 47,
+   "total": 875,
+   "event_total": 54,
    "prize": "₹7,500",
    "series": [
     {
@@ -748,13 +754,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 6
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 821,
+     "orank": 268949,
+     "chip": "freehit",
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 10,
     "best_finish": 95791,
     "best_season": "2018/19",
-    "overall_rank": 268951,
+    "overall_rank": 134140,
     "region": "India",
     "past": [
      {
@@ -812,1043 +828,19 @@
    "chips_used": [
     "3xc",
     "bboost",
+    "freehit",
     "wildcard"
    ]
   },
   {
    "rank": 5,
-   "last_rank": 5,
-   "id": 3942416,
-   "team": "115 FC",
-   "name": "Abhay Rawat",
-   "total": 819,
-   "event_total": 47,
-   "prize": "₹5,000",
-   "series": [
-    {
-     "gw": 1,
-     "net": 74,
-     "total": 74,
-     "orank": 279827,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 19
-    },
-    {
-     "gw": 2,
-     "net": 126,
-     "total": 200,
-     "orank": 9553,
-     "chip": "bboost",
-     "cap_pts": 46,
-     "cap": "B.Fernandes",
-     "bench": 0
-    },
-    {
-     "gw": 3,
-     "net": 63,
-     "total": 263,
-     "orank": 2897,
-     "chip": "freehit",
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 11
-    },
-    {
-     "gw": 4,
-     "net": 81,
-     "total": 344,
-     "orank": 10250,
-     "chip": "wildcard",
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 18
-    },
-    {
-     "gw": 5,
-     "net": 51,
-     "total": 395,
-     "orank": 14101,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 23
-    },
-    {
-     "gw": 6,
-     "net": 79,
-     "total": 474,
-     "orank": 8570,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Palmer",
-     "bench": 13
-    },
-    {
-     "gw": 7,
-     "net": 62,
-     "total": 536,
-     "orank": 30899,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 10
-    },
-    {
-     "gw": 8,
-     "net": 40,
-     "total": 576,
-     "orank": 68206,
-     "chip": null,
-     "cap_pts": 2,
-     "cap": "Rogers",
-     "bench": 13
-    },
-    {
-     "gw": 9,
-     "net": 59,
-     "total": 635,
-     "orank": 85916,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 19
-    },
-    {
-     "gw": 10,
-     "net": 44,
-     "total": 679,
-     "orank": 286307,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Rogers",
-     "bench": 17
-    },
-    {
-     "gw": 11,
-     "net": 32,
-     "total": 711,
-     "orank": 362893,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 12,
-     "net": 61,
-     "total": 772,
-     "orank": 261691,
-     "chip": null,
-     "cap_pts": 14,
-     "cap": "Calvert-Lewin",
-     "bench": 16
-    },
-    {
-     "gw": 13,
-     "net": 47,
-     "total": 819,
-     "orank": 295350,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 12
-    }
-   ],
-   "career": {
-    "seasons": 9,
-    "best_finish": 38561,
-    "best_season": "2018/19",
-    "overall_rank": 295352,
-    "region": "India",
-    "past": [
-     {
-      "s": "2016/17",
-      "pts": 968,
-      "rank": 4201938
-     },
-     {
-      "s": "2017/18",
-      "pts": 2144,
-      "rank": 290938
-     },
-     {
-      "s": "2018/19",
-      "pts": 2323,
-      "rank": 38561
-     },
-     {
-      "s": "2019/20",
-      "pts": 2301,
-      "rank": 48338
-     },
-     {
-      "s": "2020/21",
-      "pts": 2345,
-      "rank": 206478
-     },
-     {
-      "s": "2021/22",
-      "pts": 2472,
-      "rank": 151367
-     },
-     {
-      "s": "2022/23",
-      "pts": 2342,
-      "rank": 1115546
-     },
-     {
-      "s": "2023/24",
-      "pts": 2297,
-      "rank": 1066957
-     },
-     {
-      "s": "2024/25",
-      "pts": 2378,
-      "rank": 735395
-     },
-     {
-      "s": "2025/26",
-      "pts": 2217,
-      "rank": 726260
-     }
-    ]
-   },
-   "chips_used": [
-    "bboost",
-    "freehit",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 6,
-   "last_rank": 7,
-   "id": 256447,
-   "team": "Fiery Raiders",
-   "name": "Anish Joshi",
-   "total": 814,
-   "event_total": 61,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 62,
-     "total": 62,
-     "orank": 1436683,
-     "chip": "bboost",
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 0
-    },
-    {
-     "gw": 2,
-     "net": 103,
-     "total": 165,
-     "orank": 765925,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 3,
-     "net": 43,
-     "total": 208,
-     "orank": 1496797,
-     "chip": "wildcard",
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 4,
-     "net": 107,
-     "total": 315,
-     "orank": 267533,
-     "chip": null,
-     "cap_pts": 24,
-     "cap": "João Pedro",
-     "bench": 19
-    },
-    {
-     "gw": 5,
-     "net": 47,
-     "total": 362,
-     "orank": 352905,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 26
-    },
-    {
-     "gw": 6,
-     "net": 82,
-     "total": 444,
-     "orank": 161939,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Saka",
-     "bench": 13
-    },
-    {
-     "gw": 7,
-     "net": 63,
-     "total": 507,
-     "orank": 275226,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 19
-    },
-    {
-     "gw": 8,
-     "net": 45,
-     "total": 552,
-     "orank": 324175,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 12
-    },
-    {
-     "gw": 9,
-     "net": 56,
-     "total": 608,
-     "orank": 381646,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 28
-    },
-    {
-     "gw": 10,
-     "net": 59,
-     "total": 667,
-     "orank": 481356,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 11,
-     "net": 43,
-     "total": 710,
-     "orank": 382167,
-     "chip": "3xc",
-     "cap_pts": 6,
-     "cap": "Haaland",
-     "bench": 12
-    },
-    {
-     "gw": 12,
-     "net": 43,
-     "total": 753,
-     "orank": 549496,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "N.Jackson",
-     "bench": 13
-    },
-    {
-     "gw": 13,
-     "net": 61,
-     "total": 814,
-     "orank": 362997,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 11
-    }
-   ],
-   "career": {
-    "seasons": 14,
-    "best_finish": 281617,
-    "best_season": "2019/20",
-    "overall_rank": 362999,
-    "region": "India",
-    "past": [
-     {
-      "s": "2012/13",
-      "pts": 1704,
-      "rank": 1419082
-     },
-     {
-      "s": "2013/14",
-      "pts": 1894,
-      "rank": 1428373
-     },
-     {
-      "s": "2014/15",
-      "pts": 1945,
-      "rank": 391919
-     },
-     {
-      "s": "2015/16",
-      "pts": 1914,
-      "rank": 1145102
-     },
-     {
-      "s": "2016/17",
-      "pts": 1921,
-      "rank": 1036750
-     },
-     {
-      "s": "2017/18",
-      "pts": 1922,
-      "rank": 1832327
-     },
-     {
-      "s": "2018/19",
-      "pts": 2077,
-      "rank": 1046143
-     },
-     {
-      "s": "2019/20",
-      "pts": 2203,
-      "rank": 281617
-     },
-     {
-      "s": "2020/21",
-      "pts": 2308,
-      "rank": 330625
-     },
-     {
-      "s": "2021/22",
-      "pts": 2306,
-      "rank": 632323
-     },
-     {
-      "s": "2022/23",
-      "pts": 2395,
-      "rank": 687559
-     },
-     {
-      "s": "2023/24",
-      "pts": 2351,
-      "rank": 631642
-     },
-     {
-      "s": "2024/25",
-      "pts": 2205,
-      "rank": 2778514
-     },
-     {
-      "s": "2025/26",
-      "pts": 2184,
-      "rank": 1076546
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "bboost",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 7,
-   "last_rank": 8,
-   "id": 5582398,
-   "team": "Southall United",
-   "name": "Rohan Agrawal",
-   "total": 812,
-   "event_total": 60,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 53,
-     "total": 53,
-     "orank": 3482299,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 3
-    },
-    {
-     "gw": 2,
-     "net": 102,
-     "total": 155,
-     "orank": 1534195,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 4
-    },
-    {
-     "gw": 3,
-     "net": 46,
-     "total": 201,
-     "orank": 2279669,
-     "chip": null,
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 4,
-     "net": 66,
-     "total": 267,
-     "orank": 3077476,
-     "chip": "wildcard",
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 35
-    },
-    {
-     "gw": 5,
-     "net": 50,
-     "total": 317,
-     "orank": 2963253,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 12
-    },
-    {
-     "gw": 6,
-     "net": 70,
-     "total": 387,
-     "orank": 2432981,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Saka",
-     "bench": 11
-    },
-    {
-     "gw": 7,
-     "net": 66,
-     "total": 453,
-     "orank": 2357486,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 11
-    },
-    {
-     "gw": 8,
-     "net": 60,
-     "total": 513,
-     "orank": 1626593,
-     "chip": null,
-     "cap_pts": 0,
-     "cap": "João Pedro",
-     "bench": 8
-    },
-    {
-     "gw": 9,
-     "net": 74,
-     "total": 587,
-     "orank": 881386,
-     "chip": "freehit",
-     "cap_pts": 16,
-     "cap": "Palmer",
-     "bench": 29
-    },
-    {
-     "gw": 10,
-     "net": 68,
-     "total": 655,
-     "orank": 749718,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
-     "gw": 11,
-     "net": 39,
-     "total": 694,
-     "orank": 700407,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Van Hecke",
-     "bench": 12
-    },
-    {
-     "gw": 12,
-     "net": 58,
-     "total": 752,
-     "orank": 573370,
-     "chip": null,
-     "cap_pts": 14,
-     "cap": "Wirtz",
-     "bench": 9
-    },
-    {
-     "gw": 13,
-     "net": 60,
-     "total": 812,
-     "orank": 394383,
-     "chip": null,
-     "cap_pts": 20,
-     "cap": "Wirtz",
-     "bench": 12
-    }
-   ],
-   "career": {
-    "seasons": 8,
-    "best_finish": 1320699,
-    "best_season": "2020/21",
-    "overall_rank": 394385,
-    "region": "India",
-    "past": [
-     {
-      "s": "2018/19",
-      "pts": 2038,
-      "rank": 1443723
-     },
-     {
-      "s": "2019/20",
-      "pts": 1755,
-      "rank": 4772470
-     },
-     {
-      "s": "2020/21",
-      "pts": 2145,
-      "rank": 1320699
-     },
-     {
-      "s": "2022/23",
-      "pts": 2172,
-      "rank": 3054890
-     },
-     {
-      "s": "2024/25",
-      "pts": 2271,
-      "rank": 1861933
-     }
-    ]
-   },
-   "chips_used": [
-    "freehit",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 8,
-   "last_rank": 9,
-   "id": 2003955,
-   "team": "Loading...",
-   "name": "Aayush Khanna",
-   "total": 811,
-   "event_total": 60,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 42,
-     "total": 42,
-     "orank": 6633922,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 5
-    },
-    {
-     "gw": 2,
-     "net": 114,
-     "total": 156,
-     "orank": 1383722,
-     "chip": null,
-     "cap_pts": 22,
-     "cap": "Mbeumo",
-     "bench": 10
-    },
-    {
-     "gw": 3,
-     "net": 52,
-     "total": 208,
-     "orank": 1516623,
-     "chip": "3xc",
-     "cap_pts": 27,
-     "cap": "Haaland",
-     "bench": 9
-    },
-    {
-     "gw": 4,
-     "net": 75,
-     "total": 283,
-     "orank": 1711492,
-     "chip": "wildcard",
-     "cap_pts": 4,
-     "cap": "Isak",
-     "bench": 12
-    },
-    {
-     "gw": 5,
-     "net": 61,
-     "total": 344,
-     "orank": 1003072,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 11
-    },
-    {
-     "gw": 6,
-     "net": 90,
-     "total": 434,
-     "orank": 311734,
-     "chip": "bboost",
-     "cap_pts": 18,
-     "cap": "Rogers",
-     "bench": 0
-    },
-    {
-     "gw": 7,
-     "net": 73,
-     "total": 507,
-     "orank": 275226,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "De Cuyper",
-     "bench": 7
-    },
-    {
-     "gw": 8,
-     "net": 34,
-     "total": 541,
-     "orank": 560281,
-     "chip": null,
-     "cap_pts": 2,
-     "cap": "De Cuyper",
-     "bench": 6
-    },
-    {
-     "gw": 9,
-     "net": 73,
-     "total": 614,
-     "orank": 279389,
-     "chip": "freehit",
-     "cap_pts": 16,
-     "cap": "Palmer",
-     "bench": 15
-    },
-    {
-     "gw": 10,
-     "net": 53,
-     "total": 667,
-     "orank": 471467,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 9
-    },
-    {
-     "gw": 11,
-     "net": 37,
-     "total": 704,
-     "orank": 475714,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "N.Jackson",
-     "bench": 24
-    },
-    {
-     "gw": 12,
-     "net": 47,
-     "total": 751,
-     "orank": 578983,
-     "chip": null,
-     "cap_pts": 14,
-     "cap": "Wirtz",
-     "bench": 1
-    },
-    {
-     "gw": 13,
-     "net": 60,
-     "total": 811,
-     "orank": 396984,
-     "chip": null,
-     "cap_pts": 20,
-     "cap": "Wirtz",
-     "bench": 12
-    }
-   ],
-   "career": {
-    "seasons": 9,
-    "best_finish": 486041,
-    "best_season": "2024/25",
-    "overall_rank": 396986,
-    "region": "India",
-    "past": [
-     {
-      "s": "2017/18",
-      "pts": 1991,
-      "rank": 1246959
-     },
-     {
-      "s": "2018/19",
-      "pts": 1739,
-      "rank": 4500017
-     },
-     {
-      "s": "2019/20",
-      "pts": 1613,
-      "rank": 5927311
-     },
-     {
-      "s": "2020/21",
-      "pts": 1728,
-      "rank": 5076297
-     },
-     {
-      "s": "2021/22",
-      "pts": 2200,
-      "rank": 1198300
-     },
-     {
-      "s": "2022/23",
-      "pts": 2393,
-      "rank": 702122
-     },
-     {
-      "s": "2023/24",
-      "pts": 2264,
-      "rank": 1398403
-     },
-     {
-      "s": "2024/25",
-      "pts": 2413,
-      "rank": 486041
-     },
-     {
-      "s": "2025/26",
-      "pts": 2173,
-      "rank": 1206623
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "bboost",
-    "freehit",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 9,
    "last_rank": 10,
-   "id": 9695,
-   "team": "His Name is Diogo",
-   "name": "Aditya Vaidya",
-   "total": 804,
-   "event_total": 53,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 41,
-     "total": 41,
-     "orank": 6875541,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 7
-    },
-    {
-     "gw": 2,
-     "net": 78,
-     "total": 119,
-     "orank": 6095615,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 7
-    },
-    {
-     "gw": 3,
-     "net": 78,
-     "total": 197,
-     "orank": 2700348,
-     "chip": "3xc",
-     "cap_pts": 27,
-     "cap": "Haaland",
-     "bench": 5
-    },
-    {
-     "gw": 4,
-     "net": 69,
-     "total": 266,
-     "orank": 3170793,
-     "chip": null,
-     "cap_pts": 24,
-     "cap": "João Pedro",
-     "bench": 14
-    },
-    {
-     "gw": 5,
-     "net": 55,
-     "total": 321,
-     "orank": 2598730,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 5
-    },
-    {
-     "gw": 6,
-     "net": 70,
-     "total": 391,
-     "orank": 2130542,
-     "chip": "wildcard",
-     "cap_pts": 4,
-     "cap": "Saka",
-     "bench": 18
-    },
-    {
-     "gw": 7,
-     "net": 83,
-     "total": 474,
-     "orank": 1242896,
-     "chip": "bboost",
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 0
-    },
-    {
-     "gw": 8,
-     "net": 55,
-     "total": 529,
-     "orank": 920617,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 14
-    },
-    {
-     "gw": 9,
-     "net": 56,
-     "total": 585,
-     "orank": 924987,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 17
-    },
-    {
-     "gw": 10,
-     "net": 63,
-     "total": 648,
-     "orank": 921138,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 6
-    },
-    {
-     "gw": 11,
-     "net": 40,
-     "total": 688,
-     "orank": 831029,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 4
-    },
-    {
-     "gw": 12,
-     "net": 63,
-     "total": 751,
-     "orank": 583604,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "N.Jackson",
-     "bench": 9
-    },
-    {
-     "gw": 13,
-     "net": 53,
-     "total": 804,
-     "orank": 517751,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 4
-    }
-   ],
-   "career": {
-    "seasons": 11,
-    "best_finish": 15288,
-    "best_season": "2020/21",
-    "overall_rank": 517753,
-    "region": "India",
-    "past": [
-     {
-      "s": "2015/16",
-      "pts": 1852,
-      "rank": 1510607
-     },
-     {
-      "s": "2016/17",
-      "pts": 2170,
-      "rank": 103319
-     },
-     {
-      "s": "2017/18",
-      "pts": 2240,
-      "rank": 59993
-     },
-     {
-      "s": "2018/19",
-      "pts": 2238,
-      "rank": 160350
-     },
-     {
-      "s": "2019/20",
-      "pts": 2252,
-      "rank": 130612
-     },
-     {
-      "s": "2020/21",
-      "pts": 2477,
-      "rank": 15288
-     },
-     {
-      "s": "2021/22",
-      "pts": 2438,
-      "rank": 217192
-     },
-     {
-      "s": "2022/23",
-      "pts": 2583,
-      "rank": 22587
-     },
-     {
-      "s": "2023/24",
-      "pts": 2370,
-      "rank": 515854
-     },
-     {
-      "s": "2024/25",
-      "pts": 2438,
-      "rank": 350760
-     },
-     {
-      "s": "2025/26",
-      "pts": 2239,
-      "rank": 538046
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "bboost",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 10,
-   "last_rank": 6,
    "id": 46711,
    "team": "Xa bing chilling",
    "name": "Satweek Nayak",
-   "total": 797,
-   "event_total": 41,
-   "prize": null,
+   "total": 854,
+   "event_total": 57,
+   "prize": "₹5,000",
    "series": [
     {
      "gw": 1,
@@ -1979,13 +971,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 13
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 797,
+     "orank": 646856,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 14,
     "best_finish": 14603,
     "best_season": "2016/17",
-    "overall_rank": 646857,
+    "overall_rank": 310749,
     "region": "India",
     "past": [
      {
@@ -2063,13 +1065,13 @@
    ]
   },
   {
-   "rank": 11,
+   "rank": 6,
    "last_rank": 11,
    "id": 1362641,
    "team": "Carrick Janta Party",
    "name": "Pranshul Jain",
-   "total": 793,
-   "event_total": 43,
+   "total": 852,
+   "event_total": 59,
    "prize": null,
    "series": [
     {
@@ -2201,13 +1203,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 19
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 793,
+     "orank": 729253,
+     "chip": "freehit",
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 9,
     "best_finish": 182900,
     "best_season": "2025/26",
-    "overall_rank": 729252,
+    "overall_rank": 330890,
     "region": "India",
     "past": [
      {
@@ -2254,378 +1266,897 @@
    },
    "chips_used": [
     "3xc",
+    "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 12,
-   "last_rank": 12,
-   "id": 3181909,
-   "team": "Mishra's 13",
-   "name": "Aparnesh Mishra",
-   "total": 785,
-   "event_total": 40,
+   "rank": 7,
+   "last_rank": 3,
+   "id": 1086057,
+   "team": "ShakeNBake",
+   "name": "Arshaq Razack",
+   "total": 847,
+   "event_total": 19,
    "prize": null,
    "series": [
     {
      "gw": 1,
+     "net": 64,
+     "total": 64,
+     "orank": 1142767,
+     "chip": "bboost",
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 0
+    },
+    {
+     "gw": 2,
+     "net": 105,
+     "total": 169,
+     "orank": 525349,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 15
+    },
+    {
+     "gw": 3,
+     "net": 60,
+     "total": 229,
+     "orank": 314091,
+     "chip": "3xc",
+     "cap_pts": 27,
+     "cap": "Haaland",
+     "bench": 10
+    },
+    {
+     "gw": 4,
+     "net": 76,
+     "total": 305,
+     "orank": 549095,
+     "chip": null,
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 32
+    },
+    {
+     "gw": 5,
+     "net": 46,
+     "total": 351,
+     "orank": 706165,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 20
+    },
+    {
+     "gw": 6,
+     "net": 62,
+     "total": 413,
+     "orank": 946821,
+     "chip": "wildcard",
+     "cap_pts": 16,
+     "cap": "Palmer",
+     "bench": 3
+    },
+    {
+     "gw": 7,
+     "net": 73,
+     "total": 486,
+     "orank": 781035,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 8,
+     "net": 55,
+     "total": 541,
+     "orank": 551161,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 9,
+     "net": 67,
+     "total": 608,
+     "orank": 376194,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 10,
+     "net": 65,
+     "total": 673,
+     "orank": 373106,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Isak",
+     "bench": 11
+    },
+    {
+     "gw": 11,
+     "net": 42,
+     "total": 715,
+     "orank": 301573,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 6
+    },
+    {
+     "gw": 12,
      "net": 59,
-     "total": 59,
-     "orank": 1987556,
+     "total": 774,
+     "orank": 232439,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 7
+    },
+    {
+     "gw": 13,
+     "net": 54,
+     "total": 828,
+     "orank": 197813,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 2
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 828,
+     "orank": 197813,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 15,
+    "best_finish": 6474,
+    "best_season": "2025/26",
+    "overall_rank": 398734,
+    "region": "India",
+    "past": [
+     {
+      "s": "2011/12",
+      "pts": 1573,
+      "rank": 1748106
+     },
+     {
+      "s": "2012/13",
+      "pts": 1696,
+      "rank": 1454033
+     },
+     {
+      "s": "2013/14",
+      "pts": 2058,
+      "rank": 812184
+     },
+     {
+      "s": "2014/15",
+      "pts": 1698,
+      "rank": 1633820
+     },
+     {
+      "s": "2015/16",
+      "pts": 2025,
+      "rank": 520183
+     },
+     {
+      "s": "2016/17",
+      "pts": 2203,
+      "rank": 64978
+     },
+     {
+      "s": "2017/18",
+      "pts": 2179,
+      "rank": 176058
+     },
+     {
+      "s": "2018/19",
+      "pts": 2037,
+      "rank": 1456048
+     },
+     {
+      "s": "2019/20",
+      "pts": 2237,
+      "rank": 168365
+     },
+     {
+      "s": "2020/21",
+      "pts": 2206,
+      "rank": 870005
+     },
+     {
+      "s": "2021/22",
+      "pts": 2444,
+      "rank": 204027
+     },
+     {
+      "s": "2022/23",
+      "pts": 2592,
+      "rank": 16642
+     },
+     {
+      "s": "2023/24",
+      "pts": 1746,
+      "rank": 7819582
+     },
+     {
+      "s": "2024/25",
+      "pts": 2380,
+      "rank": 714717
+     },
+     {
+      "s": "2025/26",
+      "pts": 2409,
+      "rank": 6474
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "bboost",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 8,
+   "last_rank": 8,
+   "id": 2003955,
+   "team": "Loading...",
+   "name": "Aayush Khanna",
+   "total": 846,
+   "event_total": 35,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 42,
+     "total": 42,
+     "orank": 6633922,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 5
+    },
+    {
+     "gw": 2,
+     "net": 114,
+     "total": 156,
+     "orank": 1383722,
+     "chip": null,
+     "cap_pts": 22,
+     "cap": "Mbeumo",
+     "bench": 10
+    },
+    {
+     "gw": 3,
+     "net": 52,
+     "total": 208,
+     "orank": 1516623,
+     "chip": "3xc",
+     "cap_pts": 27,
+     "cap": "Haaland",
+     "bench": 9
+    },
+    {
+     "gw": 4,
+     "net": 75,
+     "total": 283,
+     "orank": 1711492,
+     "chip": "wildcard",
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 12
+    },
+    {
+     "gw": 5,
+     "net": 61,
+     "total": 344,
+     "orank": 1003072,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 11
+    },
+    {
+     "gw": 6,
+     "net": 90,
+     "total": 434,
+     "orank": 311734,
+     "chip": "bboost",
+     "cap_pts": 18,
+     "cap": "Rogers",
+     "bench": 0
+    },
+    {
+     "gw": 7,
+     "net": 73,
+     "total": 507,
+     "orank": 275226,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "De Cuyper",
+     "bench": 7
+    },
+    {
+     "gw": 8,
+     "net": 34,
+     "total": 541,
+     "orank": 560281,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "De Cuyper",
+     "bench": 6
+    },
+    {
+     "gw": 9,
+     "net": 73,
+     "total": 614,
+     "orank": 279389,
+     "chip": "freehit",
+     "cap_pts": 16,
+     "cap": "Palmer",
+     "bench": 15
+    },
+    {
+     "gw": 10,
+     "net": 53,
+     "total": 667,
+     "orank": 471467,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 9
+    },
+    {
+     "gw": 11,
+     "net": 37,
+     "total": 704,
+     "orank": 475714,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "N.Jackson",
+     "bench": 24
+    },
+    {
+     "gw": 12,
+     "net": 47,
+     "total": 751,
+     "orank": 578983,
+     "chip": null,
+     "cap_pts": 14,
+     "cap": "Wirtz",
+     "bench": 1
+    },
+    {
+     "gw": 13,
+     "net": 60,
+     "total": 811,
+     "orank": 396984,
+     "chip": null,
+     "cap_pts": 20,
+     "cap": "Wirtz",
+     "bench": 12
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 811,
+     "orank": 396984,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "Barnes",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 9,
+    "best_finish": 486041,
+    "best_season": "2024/25",
+    "overall_rank": 408722,
+    "region": "India",
+    "past": [
+     {
+      "s": "2017/18",
+      "pts": 1991,
+      "rank": 1246959
+     },
+     {
+      "s": "2018/19",
+      "pts": 1739,
+      "rank": 4500017
+     },
+     {
+      "s": "2019/20",
+      "pts": 1613,
+      "rank": 5927311
+     },
+     {
+      "s": "2020/21",
+      "pts": 1728,
+      "rank": 5076297
+     },
+     {
+      "s": "2021/22",
+      "pts": 2200,
+      "rank": 1198300
+     },
+     {
+      "s": "2022/23",
+      "pts": 2393,
+      "rank": 702122
+     },
+     {
+      "s": "2023/24",
+      "pts": 2264,
+      "rank": 1398403
+     },
+     {
+      "s": "2024/25",
+      "pts": 2413,
+      "rank": 486041
+     },
+     {
+      "s": "2025/26",
+      "pts": 2173,
+      "rank": 1206623
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "bboost",
+    "freehit",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 9,
+   "last_rank": 7,
+   "id": 5582398,
+   "team": "Southall United",
+   "name": "Rohan Agrawal",
+   "total": 843,
+   "event_total": 31,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 53,
+     "total": 53,
+     "orank": 3482299,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 3
+    },
+    {
+     "gw": 2,
+     "net": 102,
+     "total": 155,
+     "orank": 1534195,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 4
+    },
+    {
+     "gw": 3,
+     "net": 46,
+     "total": 201,
+     "orank": 2279669,
+     "chip": null,
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 13
+    },
+    {
+     "gw": 4,
+     "net": 66,
+     "total": 267,
+     "orank": 3077476,
+     "chip": "wildcard",
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 35
+    },
+    {
+     "gw": 5,
+     "net": 50,
+     "total": 317,
+     "orank": 2963253,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 12
+    },
+    {
+     "gw": 6,
+     "net": 70,
+     "total": 387,
+     "orank": 2432981,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Saka",
+     "bench": 11
+    },
+    {
+     "gw": 7,
+     "net": 66,
+     "total": 453,
+     "orank": 2357486,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 11
+    },
+    {
+     "gw": 8,
+     "net": 60,
+     "total": 513,
+     "orank": 1626593,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "João Pedro",
+     "bench": 8
+    },
+    {
+     "gw": 9,
+     "net": 74,
+     "total": 587,
+     "orank": 881386,
+     "chip": "freehit",
+     "cap_pts": 16,
+     "cap": "Palmer",
+     "bench": 29
+    },
+    {
+     "gw": 10,
+     "net": 68,
+     "total": 655,
+     "orank": 749718,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 11,
+     "net": 39,
+     "total": 694,
+     "orank": 700407,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Van Hecke",
+     "bench": 12
+    },
+    {
+     "gw": 12,
+     "net": 58,
+     "total": 752,
+     "orank": 573370,
+     "chip": null,
+     "cap_pts": 14,
+     "cap": "Wirtz",
+     "bench": 9
+    },
+    {
+     "gw": 13,
+     "net": 60,
+     "total": 812,
+     "orank": 394383,
+     "chip": null,
+     "cap_pts": 20,
+     "cap": "Wirtz",
+     "bench": 12
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 812,
+     "orank": 394383,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "Barnes",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 8,
+    "best_finish": 1320699,
+    "best_season": "2020/21",
+    "overall_rank": 460763,
+    "region": "India",
+    "past": [
+     {
+      "s": "2018/19",
+      "pts": 2038,
+      "rank": 1443723
+     },
+     {
+      "s": "2019/20",
+      "pts": 1755,
+      "rank": 4772470
+     },
+     {
+      "s": "2020/21",
+      "pts": 2145,
+      "rank": 1320699
+     },
+     {
+      "s": "2022/23",
+      "pts": 2172,
+      "rank": 3054890
+     },
+     {
+      "s": "2024/25",
+      "pts": 2271,
+      "rank": 1861933
+     }
+    ]
+   },
+   "chips_used": [
+    "freehit",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 10,
+   "last_rank": 6,
+   "id": 256447,
+   "team": "Fiery Raiders",
+   "name": "Anish Joshi",
+   "total": 842,
+   "event_total": 28,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 62,
+     "total": 62,
+     "orank": 1436683,
+     "chip": "bboost",
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 0
+    },
+    {
+     "gw": 2,
+     "net": 103,
+     "total": 165,
+     "orank": 765925,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 15
+    },
+    {
+     "gw": 3,
+     "net": 43,
+     "total": 208,
+     "orank": 1496797,
+     "chip": "wildcard",
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 13
+    },
+    {
+     "gw": 4,
+     "net": 107,
+     "total": 315,
+     "orank": 267533,
+     "chip": null,
+     "cap_pts": 24,
+     "cap": "João Pedro",
+     "bench": 19
+    },
+    {
+     "gw": 5,
+     "net": 47,
+     "total": 362,
+     "orank": 352905,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 26
+    },
+    {
+     "gw": 6,
+     "net": 82,
+     "total": 444,
+     "orank": 161939,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Saka",
+     "bench": 13
+    },
+    {
+     "gw": 7,
+     "net": 63,
+     "total": 507,
+     "orank": 275226,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 19
+    },
+    {
+     "gw": 8,
+     "net": 45,
+     "total": 552,
+     "orank": 324175,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 12
+    },
+    {
+     "gw": 9,
+     "net": 56,
+     "total": 608,
+     "orank": 381646,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 28
+    },
+    {
+     "gw": 10,
+     "net": 59,
+     "total": 667,
+     "orank": 481356,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
      "bench": 13
     },
     {
-     "gw": 2,
-     "net": 96,
-     "total": 155,
-     "orank": 1534195,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 3,
-     "net": 38,
-     "total": 193,
-     "orank": 3198740,
-     "chip": null,
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 4,
-     "net": 77,
-     "total": 270,
-     "orank": 2778338,
-     "chip": null,
-     "cap_pts": 24,
-     "cap": "João Pedro",
-     "bench": 8
-    },
-    {
-     "gw": 5,
-     "net": 48,
-     "total": 318,
-     "orank": 2831164,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 19
-    },
-    {
-     "gw": 6,
-     "net": 68,
-     "total": 386,
-     "orank": 2451033,
-     "chip": "wildcard",
-     "cap_pts": 4,
-     "cap": "Barnes",
-     "bench": 8
-    },
-    {
-     "gw": 7,
-     "net": 80,
-     "total": 466,
-     "orank": 1609384,
-     "chip": "3xc",
-     "cap_pts": 39,
-     "cap": "Haaland",
-     "bench": 18
-    },
-    {
-     "gw": 8,
-     "net": 57,
-     "total": 523,
-     "orank": 1148451,
-     "chip": null,
-     "cap_pts": 0,
-     "cap": "João Pedro",
-     "bench": 6
-    },
-    {
-     "gw": 9,
-     "net": 53,
-     "total": 576,
-     "orank": 1220421,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 4
-    },
-    {
-     "gw": 10,
-     "net": 55,
-     "total": 631,
-     "orank": 1467732,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
      "gw": 11,
-     "net": 46,
-     "total": 677,
-     "orank": 1148096,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 12,
-     "net": 68,
-     "total": 745,
-     "orank": 705158,
-     "chip": null,
-     "cap_pts": 14,
-     "cap": "Calvert-Lewin",
-     "bench": 19
-    },
-    {
-     "gw": 13,
-     "net": 40,
-     "total": 785,
-     "orank": 918878,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Rogers",
-     "bench": 5
-    }
-   ],
-   "career": {
-    "seasons": 9,
-    "best_finish": 334016,
-    "best_season": "2020/21",
-    "overall_rank": 918876,
-    "region": "India",
-    "past": [
-     {
-      "s": "2017/18",
-      "pts": 2038,
-      "rank": 882859
-     },
-     {
-      "s": "2018/19",
-      "pts": 2091,
-      "rank": 918709
-     },
-     {
-      "s": "2019/20",
-      "pts": 2018,
-      "rank": 1698145
-     },
-     {
-      "s": "2020/21",
-      "pts": 2307,
-      "rank": 334016
-     },
-     {
-      "s": "2021/22",
-      "pts": 2096,
-      "rank": 1956759
-     },
-     {
-      "s": "2022/23",
-      "pts": 2247,
-      "rank": 2124977
-     },
-     {
-      "s": "2023/24",
-      "pts": 1847,
-      "rank": 6645839
-     },
-     {
-      "s": "2025/26",
-      "pts": 2075,
-      "rank": 2691725
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 13,
-   "last_rank": 15,
-   "id": 1301167,
-   "team": "Cment_mixers",
-   "name": "Deepankar Sachdeva",
-   "total": 783,
-   "event_total": 55,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
      "net": 43,
-     "total": 43,
-     "orank": 6382778,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 4
-    },
-    {
-     "gw": 2,
-     "net": 97,
-     "total": 140,
-     "orank": 3334383,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 3
-    },
-    {
-     "gw": 3,
-     "net": 60,
-     "total": 200,
-     "orank": 2393668,
+     "total": 710,
+     "orank": 382167,
      "chip": "3xc",
-     "cap_pts": 27,
+     "cap_pts": 6,
      "cap": "Haaland",
      "bench": 12
     },
     {
-     "gw": 4,
-     "net": 87,
-     "total": 287,
-     "orank": 1454432,
-     "chip": "wildcard",
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 14
-    },
-    {
-     "gw": 5,
-     "net": 38,
-     "total": 325,
-     "orank": 2297297,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 21
-    },
-    {
-     "gw": 6,
-     "net": 69,
-     "total": 394,
-     "orank": 1971616,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 6
-    },
-    {
-     "gw": 7,
-     "net": 61,
-     "total": 455,
-     "orank": 2235848,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 3
-    },
-    {
-     "gw": 8,
-     "net": 78,
-     "total": 533,
-     "orank": 800771,
-     "chip": "freehit",
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 9
-    },
-    {
-     "gw": 9,
-     "net": 55,
-     "total": 588,
-     "orank": 849758,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 14
-    },
-    {
-     "gw": 10,
-     "net": 56,
-     "total": 644,
-     "orank": 1054832,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Isak",
-     "bench": 17
-    },
-    {
-     "gw": 11,
-     "net": 48,
-     "total": 692,
-     "orank": 747734,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
      "gw": 12,
-     "net": 36,
-     "total": 728,
-     "orank": 1171141,
+     "net": 43,
+     "total": 753,
+     "orank": 549496,
      "chip": null,
      "cap_pts": 4,
-     "cap": "Isak",
-     "bench": 16
+     "cap": "N.Jackson",
+     "bench": 13
     },
     {
      "gw": 13,
-     "net": 55,
-     "total": 783,
-     "orank": 989995,
+     "net": 61,
+     "total": 814,
+     "orank": 362997,
      "chip": null,
      "cap_pts": 16,
      "cap": "Haaland",
-     "bench": 10
+     "bench": 11
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 814,
+     "orank": 362997,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
     }
    ],
    "career": {
-    "seasons": 2,
-    "best_finish": 1128645,
-    "best_season": "2025/26",
-    "overall_rank": 989994,
+    "seasons": 14,
+    "best_finish": 281617,
+    "best_season": "2019/20",
+    "overall_rank": 472558,
     "region": "India",
     "past": [
      {
+      "s": "2012/13",
+      "pts": 1704,
+      "rank": 1419082
+     },
+     {
+      "s": "2013/14",
+      "pts": 1894,
+      "rank": 1428373
+     },
+     {
+      "s": "2014/15",
+      "pts": 1945,
+      "rank": 391919
+     },
+     {
+      "s": "2015/16",
+      "pts": 1914,
+      "rank": 1145102
+     },
+     {
+      "s": "2016/17",
+      "pts": 1921,
+      "rank": 1036750
+     },
+     {
+      "s": "2017/18",
+      "pts": 1922,
+      "rank": 1832327
+     },
+     {
+      "s": "2018/19",
+      "pts": 2077,
+      "rank": 1046143
+     },
+     {
+      "s": "2019/20",
+      "pts": 2203,
+      "rank": 281617
+     },
+     {
+      "s": "2020/21",
+      "pts": 2308,
+      "rank": 330625
+     },
+     {
+      "s": "2021/22",
+      "pts": 2306,
+      "rank": 632323
+     },
+     {
+      "s": "2022/23",
+      "pts": 2395,
+      "rank": 687559
+     },
+     {
+      "s": "2023/24",
+      "pts": 2351,
+      "rank": 631642
+     },
+     {
       "s": "2024/25",
-      "pts": 1978,
-      "rank": 5739958
+      "pts": 2205,
+      "rank": 2778514
      },
      {
       "s": "2025/26",
-      "pts": 2180,
-      "rank": 1128645
+      "pts": 2184,
+      "rank": 1076546
      }
     ]
    },
    "chips_used": [
     "3xc",
-    "freehit",
+    "bboost",
     "wildcard"
    ]
   },
   {
-   "rank": 14,
-   "last_rank": 16,
+   "rank": 11,
+   "last_rank": 14,
    "id": 4795345,
    "team": "Malisahi Randuas",
    "name": "Parakh Tripathy",
-   "total": 781,
-   "event_total": 54,
+   "total": 838,
+   "event_total": 57,
    "prize": null,
    "series": [
     {
@@ -2757,13 +2288,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 3
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 781,
+     "orank": 1027385,
+     "chip": "freehit",
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 13,
     "best_finish": 60517,
     "best_season": "2015/16",
-    "overall_rank": 1027384,
+    "overall_rank": 525119,
     "region": "India",
     "past": [
      {
@@ -2831,17 +2372,239 @@
    "chips_used": [
     "3xc",
     "bboost",
+    "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 15,
-   "last_rank": 18,
+   "rank": 12,
+   "last_rank": 9,
+   "id": 9695,
+   "team": "His Name is Diogo",
+   "name": "Aditya Vaidya",
+   "total": 838,
+   "event_total": 34,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 41,
+     "total": 41,
+     "orank": 6875541,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 7
+    },
+    {
+     "gw": 2,
+     "net": 78,
+     "total": 119,
+     "orank": 6095615,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 7
+    },
+    {
+     "gw": 3,
+     "net": 78,
+     "total": 197,
+     "orank": 2700348,
+     "chip": "3xc",
+     "cap_pts": 27,
+     "cap": "Haaland",
+     "bench": 5
+    },
+    {
+     "gw": 4,
+     "net": 69,
+     "total": 266,
+     "orank": 3170793,
+     "chip": null,
+     "cap_pts": 24,
+     "cap": "João Pedro",
+     "bench": 14
+    },
+    {
+     "gw": 5,
+     "net": 55,
+     "total": 321,
+     "orank": 2598730,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 5
+    },
+    {
+     "gw": 6,
+     "net": 70,
+     "total": 391,
+     "orank": 2130542,
+     "chip": "wildcard",
+     "cap_pts": 4,
+     "cap": "Saka",
+     "bench": 18
+    },
+    {
+     "gw": 7,
+     "net": 83,
+     "total": 474,
+     "orank": 1242896,
+     "chip": "bboost",
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 0
+    },
+    {
+     "gw": 8,
+     "net": 55,
+     "total": 529,
+     "orank": 920617,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 14
+    },
+    {
+     "gw": 9,
+     "net": 56,
+     "total": 585,
+     "orank": 924987,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 17
+    },
+    {
+     "gw": 10,
+     "net": 63,
+     "total": 648,
+     "orank": 921138,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 6
+    },
+    {
+     "gw": 11,
+     "net": 40,
+     "total": 688,
+     "orank": 831029,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 4
+    },
+    {
+     "gw": 12,
+     "net": 63,
+     "total": 751,
+     "orank": 583604,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "N.Jackson",
+     "bench": 9
+    },
+    {
+     "gw": 13,
+     "net": 53,
+     "total": 804,
+     "orank": 517751,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 4
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 804,
+     "orank": 517751,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Evanilson",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 11,
+    "best_finish": 15288,
+    "best_season": "2020/21",
+    "overall_rank": 530995,
+    "region": "India",
+    "past": [
+     {
+      "s": "2015/16",
+      "pts": 1852,
+      "rank": 1510607
+     },
+     {
+      "s": "2016/17",
+      "pts": 2170,
+      "rank": 103319
+     },
+     {
+      "s": "2017/18",
+      "pts": 2240,
+      "rank": 59993
+     },
+     {
+      "s": "2018/19",
+      "pts": 2238,
+      "rank": 160350
+     },
+     {
+      "s": "2019/20",
+      "pts": 2252,
+      "rank": 130612
+     },
+     {
+      "s": "2020/21",
+      "pts": 2477,
+      "rank": 15288
+     },
+     {
+      "s": "2021/22",
+      "pts": 2438,
+      "rank": 217192
+     },
+     {
+      "s": "2022/23",
+      "pts": 2583,
+      "rank": 22587
+     },
+     {
+      "s": "2023/24",
+      "pts": 2370,
+      "rank": 515854
+     },
+     {
+      "s": "2024/25",
+      "pts": 2438,
+      "rank": 350760
+     },
+     {
+      "s": "2025/26",
+      "pts": 2239,
+      "rank": 538046
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "bboost",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 13,
+   "last_rank": 15,
    "id": 427154,
    "team": "KingOfKings Fc",
    "name": "Abhiraj Singh",
-   "total": 778,
-   "event_total": 53,
+   "total": 837,
+   "event_total": 59,
    "prize": null,
    "series": [
     {
@@ -2973,13 +2736,23 @@
      "cap_pts": 2,
      "cap": "B.Fernandes",
      "bench": 2
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 778,
+     "orank": 1110316,
+     "chip": null,
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 12,
     "best_finish": 28582,
     "best_season": "2021/22",
-    "overall_rank": 1110316,
+    "overall_rank": 541255,
     "region": "India",
     "past": [
      {
@@ -3041,13 +2814,13 @@
    ]
   },
   {
-   "rank": 16,
-   "last_rank": 14,
+   "rank": 14,
+   "last_rank": 16,
    "id": 374875,
    "team": "Fluente in Football",
    "name": "Yash Beohar",
-   "total": 777,
-   "event_total": 45,
+   "total": 836,
+   "event_total": 59,
    "prize": null,
    "series": [
     {
@@ -3179,13 +2952,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 12
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 777,
+     "orank": 1144981,
+     "chip": "freehit",
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 10,
     "best_finish": 30971,
     "best_season": "2018/19",
-    "overall_rank": 1144981,
+    "overall_rank": 559840,
     "region": "India",
     "past": [
      {
@@ -3238,373 +3021,18 @@
    "chips_used": [
     "3xc",
     "bboost",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 17,
-   "last_rank": 13,
-   "id": 3323226,
-   "team": "ItDzntMata",
-   "name": "Danish Javed",
-   "total": 775,
-   "event_total": 42,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 40,
-     "total": 40,
-     "orank": 7094513,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 13
-    },
-    {
-     "gw": 2,
-     "net": 118,
-     "total": 158,
-     "orank": 1213143,
-     "chip": null,
-     "cap_pts": 46,
-     "cap": "B.Fernandes",
-     "bench": 7
-    },
-    {
-     "gw": 3,
-     "net": 55,
-     "total": 213,
-     "orank": 1065607,
-     "chip": "3xc",
-     "cap_pts": 27,
-     "cap": "Haaland",
-     "bench": 20
-    },
-    {
-     "gw": 4,
-     "net": 71,
-     "total": 284,
-     "orank": 1622014,
-     "chip": "wildcard",
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 10
-    },
-    {
-     "gw": 5,
-     "net": 60,
-     "total": 344,
-     "orank": 996186,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 6,
-     "net": 80,
-     "total": 424,
-     "orank": 547376,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 15
-    },
-    {
-     "gw": 7,
-     "net": 69,
-     "total": 493,
-     "orank": 569690,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 8,
-     "net": 34,
-     "total": 527,
-     "orank": 1000945,
-     "chip": null,
-     "cap_pts": 0,
-     "cap": "João Pedro",
-     "bench": 4
-    },
-    {
-     "gw": 9,
-     "net": 58,
-     "total": 585,
-     "orank": 924987,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 17
-    },
-    {
-     "gw": 10,
-     "net": 55,
-     "total": 640,
-     "orank": 1164262,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 11
-    },
-    {
-     "gw": 11,
-     "net": 34,
-     "total": 674,
-     "orank": 1251719,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 11
-    },
-    {
-     "gw": 12,
-     "net": 59,
-     "total": 733,
-     "orank": 1012778,
-     "chip": null,
-     "cap_pts": 14,
-     "cap": "Calvert-Lewin",
-     "bench": 5
-    },
-    {
-     "gw": 13,
-     "net": 42,
-     "total": 775,
-     "orank": 1196902,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 19
-    }
-   ],
-   "career": {
-    "seasons": 5,
-    "best_finish": 273503,
-    "best_season": "2024/25",
-    "overall_rank": 1196903,
-    "region": "India",
-    "past": [
-     {
-      "s": "2021/22",
-      "pts": 1613,
-      "rank": 6584642
-     },
-     {
-      "s": "2022/23",
-      "pts": 2389,
-      "rank": 732972
-     },
-     {
-      "s": "2023/24",
-      "pts": 2380,
-      "rank": 461598
-     },
-     {
-      "s": "2024/25",
-      "pts": 2455,
-      "rank": 273503
-     },
-     {
-      "s": "2025/26",
-      "pts": 2122,
-      "rank": 1917309
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 18,
-   "last_rank": 22,
-   "id": 6023506,
-   "team": "sakalaka",
-   "name": "prateek gupta",
-   "total": 773,
-   "event_total": 65,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 29,
-     "total": 29,
-     "orank": 8566706,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 8
-    },
-    {
-     "gw": 2,
-     "net": 101,
-     "total": 130,
-     "orank": 4603574,
-     "chip": null,
-     "cap_pts": 46,
-     "cap": "B.Fernandes",
-     "bench": 16
-    },
-    {
-     "gw": 3,
-     "net": 48,
-     "total": 178,
-     "orank": 5141430,
-     "chip": null,
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 11
-    },
-    {
-     "gw": 4,
-     "net": 69,
-     "total": 247,
-     "orank": 4982912,
-     "chip": "wildcard",
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 27
-    },
-    {
-     "gw": 5,
-     "net": 46,
-     "total": 293,
-     "orank": 5109269,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 12
-    },
-    {
-     "gw": 6,
-     "net": 84,
-     "total": 377,
-     "orank": 3104076,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 23
-    },
-    {
-     "gw": 7,
-     "net": 74,
-     "total": 451,
-     "orank": 2431313,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 5
-    },
-    {
-     "gw": 8,
-     "net": 41,
-     "total": 492,
-     "orank": 2738231,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 16
-    },
-    {
-     "gw": 9,
-     "net": 61,
-     "total": 553,
-     "orank": 2217964,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 17
-    },
-    {
-     "gw": 10,
-     "net": 72,
-     "total": 625,
-     "orank": 1697158,
-     "chip": "freehit",
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 4
-    },
-    {
-     "gw": 11,
-     "net": 39,
-     "total": 664,
-     "orank": 1593370,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
-     "gw": 12,
-     "net": 44,
-     "total": 708,
-     "orank": 1834597,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "N.Jackson",
-     "bench": 3
-    },
-    {
-     "gw": 13,
-     "net": 65,
-     "total": 773,
-     "orank": 1257136,
-     "chip": "3xc",
-     "cap_pts": 24,
-     "cap": "Haaland",
-     "bench": 20
-    }
-   ],
-   "career": {
-    "seasons": 5,
-    "best_finish": 117338,
-    "best_season": "2025/26",
-    "overall_rank": 1257137,
-    "region": "India",
-    "past": [
-     {
-      "s": "2021/22",
-      "pts": 1711,
-      "rank": 5696751
-     },
-     {
-      "s": "2023/24",
-      "pts": 1858,
-      "rank": 6514040
-     },
-     {
-      "s": "2024/25",
-      "pts": 1911,
-      "rank": 6411589
-     },
-     {
-      "s": "2025/26",
-      "pts": 2320,
-      "rank": 117338
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
     "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 19,
-   "last_rank": 19,
-   "id": 5970777,
-   "team": "fpl_26_27",
-   "name": "Karan Chopra",
-   "total": 773,
-   "event_total": 52,
+   "rank": 15,
+   "last_rank": 12,
+   "id": 3181909,
+   "team": "Mishra's 13",
+   "name": "Aparnesh Mishra",
+   "total": 832,
+   "event_total": 47,
    "prize": null,
    "series": [
     {
@@ -3615,426 +3043,201 @@
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 18
+     "bench": 13
     },
     {
      "gw": 2,
-     "net": 80,
-     "total": 139,
-     "orank": 3345863,
+     "net": 96,
+     "total": 155,
+     "orank": 1534195,
      "chip": null,
      "cap_pts": 26,
      "cap": "Haaland",
-     "bench": 14
+     "bench": 15
     },
     {
      "gw": 3,
-     "net": 47,
-     "total": 186,
-     "orank": 4044609,
-     "chip": "wildcard",
+     "net": 38,
+     "total": 193,
+     "orank": 3198740,
+     "chip": null,
      "cap_pts": 18,
      "cap": "Haaland",
-     "bench": 13
+     "bench": 15
     },
     {
      "gw": 4,
      "net": 77,
-     "total": 263,
-     "orank": 3430081,
+     "total": 270,
+     "orank": 2778338,
      "chip": null,
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 15
+     "cap_pts": 24,
+     "cap": "João Pedro",
+     "bench": 8
     },
     {
      "gw": 5,
      "net": 48,
-     "total": 311,
-     "orank": 3440315,
+     "total": 318,
+     "orank": 2831164,
      "chip": null,
      "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 8
-    },
-    {
-     "gw": 6,
-     "net": 78,
-     "total": 389,
-     "orank": 2243697,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 14
-    },
-    {
-     "gw": 7,
-     "net": 67,
-     "total": 456,
-     "orank": 2154292,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 6
-    },
-    {
-     "gw": 8,
-     "net": 45,
-     "total": 501,
-     "orank": 2218646,
-     "chip": null,
-     "cap_pts": 0,
-     "cap": "João Pedro",
-     "bench": 22
-    },
-    {
-     "gw": 9,
-     "net": 56,
-     "total": 557,
-     "orank": 2035818,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 29
-    },
-    {
-     "gw": 10,
-     "net": 58,
-     "total": 615,
-     "orank": 2132983,
-     "chip": null,
-     "cap_pts": 4,
      "cap": "Haaland",
      "bench": 19
     },
     {
-     "gw": 11,
-     "net": 51,
-     "total": 666,
-     "orank": 1530219,
-     "chip": "bboost",
+     "gw": 6,
+     "net": 68,
+     "total": 386,
+     "orank": 2451033,
+     "chip": "wildcard",
      "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 0
+     "cap": "Barnes",
+     "bench": 8
     },
     {
-     "gw": 12,
-     "net": 55,
-     "total": 721,
-     "orank": 1373015,
+     "gw": 7,
+     "net": 80,
+     "total": 466,
+     "orank": 1609384,
+     "chip": "3xc",
+     "cap_pts": 39,
+     "cap": "Haaland",
+     "bench": 18
+    },
+    {
+     "gw": 8,
+     "net": 57,
+     "total": 523,
+     "orank": 1148451,
      "chip": null,
-     "cap_pts": 18,
+     "cap_pts": 0,
+     "cap": "João Pedro",
+     "bench": 6
+    },
+    {
+     "gw": 9,
+     "net": 53,
+     "total": 576,
+     "orank": 1220421,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 4
+    },
+    {
+     "gw": 10,
+     "net": 55,
+     "total": 631,
+     "orank": 1467732,
+     "chip": null,
+     "cap_pts": 4,
      "cap": "Haaland",
      "bench": 15
     },
     {
-     "gw": 13,
-     "net": 52,
-     "total": 773,
-     "orank": 1269600,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 12
-    }
-   ],
-   "career": {
-    "seasons": 11,
-    "best_finish": 81907,
-    "best_season": "2020/21",
-    "overall_rank": 1269600,
-    "region": "India",
-    "past": [
-     {
-      "s": "2015/16",
-      "pts": 1761,
-      "rank": 1968214
-     },
-     {
-      "s": "2016/17",
-      "pts": 1668,
-      "rank": 2687978
-     },
-     {
-      "s": "2017/18",
-      "pts": 1999,
-      "rank": 1183830
-     },
-     {
-      "s": "2018/19",
-      "pts": 2218,
-      "rank": 212247
-     },
-     {
-      "s": "2019/20",
-      "pts": 1757,
-      "rank": 4749431
-     },
-     {
-      "s": "2020/21",
-      "pts": 2403,
-      "rank": 81907
-     },
-     {
-      "s": "2021/22",
-      "pts": 2030,
-      "rank": 2516257
-     },
-     {
-      "s": "2022/23",
-      "pts": 2273,
-      "rank": 1821863
-     },
-     {
-      "s": "2023/24",
-      "pts": 1927,
-      "rank": 5663461
-     },
-     {
-      "s": "2024/25",
-      "pts": 2136,
-      "rank": 3773777
-     },
-     {
-      "s": "2025/26",
-      "pts": 1505,
-      "rank": 11118394
-     }
-    ]
-   },
-   "chips_used": [
-    "bboost",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 20,
-   "last_rank": 17,
-   "id": 5926399,
-   "team": "BattleBorn",
-   "name": "Aquib Razack",
-   "total": 772,
-   "event_total": 46,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 74,
-     "total": 74,
-     "orank": 279827,
-     "chip": "bboost",
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 0
-    },
-    {
-     "gw": 2,
-     "net": 103,
-     "total": 177,
-     "orank": 255722,
-     "chip": null,
-     "cap_pts": 46,
-     "cap": "B.Fernandes",
-     "bench": 23
-    },
-    {
-     "gw": 3,
-     "net": 45,
-     "total": 222,
-     "orank": 544926,
-     "chip": "wildcard",
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 4,
-     "net": 92,
-     "total": 314,
-     "orank": 278598,
-     "chip": null,
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 23
-    },
-    {
-     "gw": 5,
-     "net": 40,
-     "total": 354,
-     "orank": 572645,
-     "chip": null,
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 19
-    },
-    {
-     "gw": 6,
-     "net": 77,
-     "total": 431,
-     "orank": 366004,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Saka",
-     "bench": 14
-    },
-    {
-     "gw": 7,
-     "net": 67,
-     "total": 498,
-     "orank": 440738,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 7
-    },
-    {
-     "gw": 8,
-     "net": 38,
-     "total": 536,
-     "orank": 688878,
-     "chip": null,
-     "cap_pts": -2,
-     "cap": "Palmer",
-     "bench": 11
-    },
-    {
-     "gw": 9,
-     "net": 58,
-     "total": 594,
-     "orank": 664912,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 33
-    },
-    {
-     "gw": 10,
-     "net": 58,
-     "total": 652,
-     "orank": 802919,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 7
-    },
-    {
      "gw": 11,
-     "net": 30,
-     "total": 682,
-     "orank": 991699,
+     "net": 46,
+     "total": 677,
+     "orank": 1148096,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 23
+     "bench": 15
     },
     {
      "gw": 12,
-     "net": 44,
-     "total": 726,
-     "orank": 1206824,
+     "net": 68,
+     "total": 745,
+     "orank": 705158,
      "chip": null,
-     "cap_pts": 18,
-     "cap": "Haaland",
-     "bench": 30
+     "cap_pts": 14,
+     "cap": "Calvert-Lewin",
+     "bench": 19
     },
     {
      "gw": 13,
-     "net": 46,
-     "total": 772,
-     "orank": 1280539,
+     "net": 40,
+     "total": 785,
+     "orank": 918878,
      "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
+     "cap_pts": 4,
+     "cap": "Rogers",
      "bench": 5
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 785,
+     "orank": 918878,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
-    "seasons": 13,
-    "best_finish": 71857,
+    "seasons": 9,
+    "best_finish": 334016,
     "best_season": "2020/21",
-    "overall_rank": 1280539,
+    "overall_rank": 626256,
     "region": "India",
     "past": [
      {
-      "s": "2012/13",
-      "pts": 248,
-      "rank": 2595509
-     },
-     {
-      "s": "2013/14",
-      "pts": 158,
-      "rank": 3199537
-     },
-     {
-      "s": "2014/15",
-      "pts": 1874,
-      "rank": 717909
-     },
-     {
-      "s": "2015/16",
-      "pts": 1788,
-      "rank": 1845961
-     },
-     {
-      "s": "2016/17",
-      "pts": 1633,
-      "rank": 2896780
-     },
-     {
       "s": "2017/18",
-      "pts": 1910,
-      "rank": 1929447
+      "pts": 2038,
+      "rank": 882859
      },
      {
       "s": "2018/19",
-      "pts": 2106,
-      "rank": 794176
+      "pts": 2091,
+      "rank": 918709
+     },
+     {
+      "s": "2019/20",
+      "pts": 2018,
+      "rank": 1698145
      },
      {
       "s": "2020/21",
-      "pts": 2410,
-      "rank": 71857
+      "pts": 2307,
+      "rank": 334016
      },
      {
       "s": "2021/22",
-      "pts": 1981,
-      "rank": 2969974
+      "pts": 2096,
+      "rank": 1956759
      },
      {
       "s": "2022/23",
-      "pts": 2238,
-      "rank": 2228040
+      "pts": 2247,
+      "rank": 2124977
      },
      {
       "s": "2023/24",
-      "pts": 2483,
-      "rank": 105370
-     },
-     {
-      "s": "2024/25",
-      "pts": 2006,
-      "rank": 5429054
+      "pts": 1847,
+      "rank": 6645839
      },
      {
       "s": "2025/26",
-      "pts": 2275,
-      "rank": 297407
+      "pts": 2075,
+      "rank": 2691725
      }
     ]
    },
    "chips_used": [
-    "bboost",
+    "3xc",
     "wildcard"
    ]
   },
   {
-   "rank": 21,
-   "last_rank": 20,
+   "rank": 16,
+   "last_rank": 21,
    "id": 79306,
    "team": "Totally Szobo",
    "name": "Abhinav Premsekhar",
-   "total": 772,
-   "event_total": 62,
+   "total": 828,
+   "event_total": 56,
    "prize": null,
    "series": [
     {
@@ -4166,13 +3369,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 3
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 772,
+     "orank": 1294338,
+     "chip": "freehit",
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 15,
     "best_finish": 27153,
     "best_season": "2022/23",
-    "overall_rank": 1294338,
+    "overall_rank": 704624,
     "region": "India",
     "past": [
      {
@@ -4235,291 +3448,65 @@
    "chips_used": [
     "3xc",
     "bboost",
-    "wildcard"
-   ]
-  },
-  {
-   "rank": 22,
-   "last_rank": 23,
-   "id": 3909562,
-   "team": "Goal Diggers FC",
-   "name": "Varun Khurana",
-   "total": 751,
-   "event_total": 43,
-   "prize": null,
-   "series": [
-    {
-     "gw": 1,
-     "net": 44,
-     "total": 44,
-     "orank": 6124832,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "B.Fernandes",
-     "bench": 5
-    },
-    {
-     "gw": 2,
-     "net": 107,
-     "total": 151,
-     "orank": 1938967,
-     "chip": null,
-     "cap_pts": 46,
-     "cap": "B.Fernandes",
-     "bench": 16
-    },
-    {
-     "gw": 3,
-     "net": 56,
-     "total": 207,
-     "orank": 1609623,
-     "chip": "3xc",
-     "cap_pts": 27,
-     "cap": "Haaland",
-     "bench": 18
-    },
-    {
-     "gw": 4,
-     "net": 73,
-     "total": 280,
-     "orank": 1936996,
-     "chip": "freehit",
-     "cap_pts": 4,
-     "cap": "Isak",
-     "bench": 6
-    },
-    {
-     "gw": 5,
-     "net": 52,
-     "total": 332,
-     "orank": 1724545,
-     "chip": "wildcard",
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 14
-    },
-    {
-     "gw": 6,
-     "net": 80,
-     "total": 412,
-     "orank": 976197,
-     "chip": "bboost",
-     "cap_pts": 12,
-     "cap": "Haaland",
-     "bench": 0
-    },
-    {
-     "gw": 7,
-     "net": 65,
-     "total": 477,
-     "orank": 1116509,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Haaland",
-     "bench": 17
-    },
-    {
-     "gw": 8,
-     "net": 58,
-     "total": 535,
-     "orank": 722416,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
-     "bench": 13
-    },
-    {
-     "gw": 9,
-     "net": 57,
-     "total": 592,
-     "orank": 716489,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 16
-    },
-    {
-     "gw": 10,
-     "net": 50,
-     "total": 642,
-     "orank": 1094027,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 22
-    },
-    {
-     "gw": 11,
-     "net": 29,
-     "total": 671,
-     "orank": 1345510,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Haaland",
-     "bench": 12
-    },
-    {
-     "gw": 12,
-     "net": 37,
-     "total": 708,
-     "orank": 1840408,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "N.Jackson",
-     "bench": 14
-    },
-    {
-     "gw": 13,
-     "net": 43,
-     "total": 751,
-     "orank": 2017706,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "N.Jackson",
-     "bench": 1
-    }
-   ],
-   "career": {
-    "seasons": 15,
-    "best_finish": 410102,
-    "best_season": "2009/10",
-    "overall_rank": 2017701,
-    "region": "India",
-    "past": [
-     {
-      "s": "2009/10",
-      "pts": 2007,
-      "rank": 410102
-     },
-     {
-      "s": "2010/11",
-      "pts": 436,
-      "rank": 2410553
-     },
-     {
-      "s": "2014/15",
-      "pts": 1618,
-      "rank": 2018117
-     },
-     {
-      "s": "2015/16",
-      "pts": 1876,
-      "rank": 1373047
-     },
-     {
-      "s": "2016/17",
-      "pts": 1871,
-      "rank": 1353593
-     },
-     {
-      "s": "2017/18",
-      "pts": 2023,
-      "rank": 997568
-     },
-     {
-      "s": "2018/19",
-      "pts": 1952,
-      "rank": 2469798
-     },
-     {
-      "s": "2019/20",
-      "pts": 2086,
-      "rank": 1028638
-     },
-     {
-      "s": "2020/21",
-      "pts": 1830,
-      "rank": 4232200
-     },
-     {
-      "s": "2021/22",
-      "pts": 2249,
-      "rank": 909717
-     },
-     {
-      "s": "2022/23",
-      "pts": 2345,
-      "rank": 1090210
-     },
-     {
-      "s": "2023/24",
-      "pts": 2175,
-      "rank": 2517841
-     },
-     {
-      "s": "2024/25",
-      "pts": 2185,
-      "rank": 3071061
-     },
-     {
-      "s": "2025/26",
-      "pts": 1930,
-      "rank": 5360778
-     }
-    ]
-   },
-   "chips_used": [
-    "3xc",
-    "bboost",
     "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 23,
-   "last_rank": 21,
-   "id": 2354537,
-   "team": "MaSalah",
-   "name": "Raveesh Kalra",
-   "total": 745,
+   "rank": 17,
+   "last_rank": 17,
+   "id": 3323226,
+   "team": "ItDzntMata",
+   "name": "Danish Javed",
+   "total": 811,
    "event_total": 36,
    "prize": null,
    "series": [
     {
      "gw": 1,
-     "net": 63,
-     "total": 63,
-     "orank": 1282717,
-     "chip": "bboost",
+     "net": 40,
+     "total": 40,
+     "orank": 7094513,
+     "chip": null,
      "cap_pts": 4,
      "cap": "B.Fernandes",
-     "bench": 0
+     "bench": 13
     },
     {
      "gw": 2,
-     "net": 109,
-     "total": 172,
-     "orank": 404244,
+     "net": 118,
+     "total": 158,
+     "orank": 1213143,
      "chip": null,
      "cap_pts": 46,
      "cap": "B.Fernandes",
-     "bench": 26
+     "bench": 7
     },
     {
      "gw": 3,
-     "net": 47,
-     "total": 219,
-     "orank": 717233,
-     "chip": null,
-     "cap_pts": 18,
+     "net": 55,
+     "total": 213,
+     "orank": 1065607,
+     "chip": "3xc",
+     "cap_pts": 27,
      "cap": "Haaland",
-     "bench": 15
+     "bench": 20
     },
     {
      "gw": 4,
-     "net": 70,
-     "total": 289,
-     "orank": 1306162,
+     "net": 71,
+     "total": 284,
+     "orank": 1622014,
      "chip": "wildcard",
-     "cap_pts": 10,
-     "cap": "Palmer",
-     "bench": 22
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 10
     },
     {
      "gw": 5,
-     "net": 51,
-     "total": 340,
-     "orank": 1218344,
+     "net": 60,
+     "total": 344,
+     "orank": 996186,
      "chip": null,
      "cap_pts": 12,
      "cap": "Haaland",
@@ -4527,59 +3514,59 @@
     },
     {
      "gw": 6,
-     "net": 68,
-     "total": 408,
-     "orank": 1161332,
+     "net": 80,
+     "total": 424,
+     "orank": 547376,
      "chip": null,
-     "cap_pts": 18,
-     "cap": "Calafiori",
-     "bench": 5
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 15
     },
     {
      "gw": 7,
-     "net": 54,
-     "total": 462,
-     "orank": 1812913,
+     "net": 69,
+     "total": 493,
+     "orank": 569690,
      "chip": null,
-     "cap_pts": 12,
-     "cap": "Calafiori",
-     "bench": 10
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 13
     },
     {
      "gw": 8,
-     "net": 62,
-     "total": 524,
-     "orank": 1103732,
+     "net": 34,
+     "total": 527,
+     "orank": 1000945,
      "chip": null,
-     "cap_pts": 16,
-     "cap": "Haaland",
+     "cap_pts": 0,
+     "cap": "João Pedro",
      "bench": 4
     },
     {
      "gw": 9,
-     "net": 50,
-     "total": 574,
-     "orank": 1291707,
+     "net": 58,
+     "total": 585,
+     "orank": 924987,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 8
+     "bench": 17
     },
     {
      "gw": 10,
-     "net": 42,
-     "total": 616,
-     "orank": 2066590,
+     "net": 55,
+     "total": 640,
+     "orank": 1164262,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 16
+     "bench": 11
     },
     {
      "gw": 11,
-     "net": 37,
-     "total": 653,
-     "orank": 2046669,
+     "net": 34,
+     "total": 674,
+     "orank": 1251719,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -4587,61 +3574,462 @@
     },
     {
      "gw": 12,
-     "net": 56,
-     "total": 709,
-     "orank": 1808671,
+     "net": 59,
+     "total": 733,
+     "orank": 1012778,
      "chip": null,
-     "cap_pts": 4,
-     "cap": "Isak",
-     "bench": 14
+     "cap_pts": 14,
+     "cap": "Calvert-Lewin",
+     "bench": 5
     },
     {
      "gw": 13,
-     "net": 36,
-     "total": 745,
-     "orank": 2267513,
+     "net": 42,
+     "total": 775,
+     "orank": 1196902,
      "chip": null,
-     "cap_pts": 4,
-     "cap": "Isak",
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 19
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 775,
+     "orank": 1196902,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
      "bench": 0
     }
    ],
    "career": {
-    "seasons": 6,
-    "best_finish": 8917,
-    "best_season": "2021/22",
-    "overall_rank": 2267506,
+    "seasons": 5,
+    "best_finish": 273503,
+    "best_season": "2024/25",
+    "overall_rank": 1094916,
     "region": "India",
     "past": [
      {
-      "s": "2020/21",
-      "pts": 2459,
-      "rank": 24437
-     },
-     {
       "s": "2021/22",
-      "pts": 2630,
-      "rank": 8917
+      "pts": 1613,
+      "rank": 6584642
      },
      {
       "s": "2022/23",
-      "pts": 2469,
-      "rank": 280750
+      "pts": 2389,
+      "rank": 732972
      },
      {
       "s": "2023/24",
-      "pts": 2419,
-      "rank": 285208
+      "pts": 2380,
+      "rank": 461598
      },
      {
       "s": "2024/25",
-      "pts": 2192,
-      "rank": 2964047
+      "pts": 2455,
+      "rank": 273503
      },
      {
       "s": "2025/26",
-      "pts": 1698,
-      "rank": 9146930
+      "pts": 2122,
+      "rank": 1917309
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 18,
+   "last_rank": 13,
+   "id": 1301167,
+   "team": "Cment_mixers",
+   "name": "Deepankar Sachdeva",
+   "total": 808,
+   "event_total": 25,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 43,
+     "total": 43,
+     "orank": 6382778,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 4
+    },
+    {
+     "gw": 2,
+     "net": 97,
+     "total": 140,
+     "orank": 3334383,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 3
+    },
+    {
+     "gw": 3,
+     "net": 60,
+     "total": 200,
+     "orank": 2393668,
+     "chip": "3xc",
+     "cap_pts": 27,
+     "cap": "Haaland",
+     "bench": 12
+    },
+    {
+     "gw": 4,
+     "net": 87,
+     "total": 287,
+     "orank": 1454432,
+     "chip": "wildcard",
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 14
+    },
+    {
+     "gw": 5,
+     "net": 38,
+     "total": 325,
+     "orank": 2297297,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 21
+    },
+    {
+     "gw": 6,
+     "net": 69,
+     "total": 394,
+     "orank": 1971616,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 6
+    },
+    {
+     "gw": 7,
+     "net": 61,
+     "total": 455,
+     "orank": 2235848,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 3
+    },
+    {
+     "gw": 8,
+     "net": 78,
+     "total": 533,
+     "orank": 800771,
+     "chip": "freehit",
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 9
+    },
+    {
+     "gw": 9,
+     "net": 55,
+     "total": 588,
+     "orank": 849758,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 14
+    },
+    {
+     "gw": 10,
+     "net": 56,
+     "total": 644,
+     "orank": 1054832,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Isak",
+     "bench": 17
+    },
+    {
+     "gw": 11,
+     "net": 48,
+     "total": 692,
+     "orank": 747734,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 12,
+     "net": 36,
+     "total": 728,
+     "orank": 1171141,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 16
+    },
+    {
+     "gw": 13,
+     "net": 55,
+     "total": 783,
+     "orank": 989995,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 10
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 783,
+     "orank": 989995,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 2,
+    "best_finish": 1128645,
+    "best_season": "2025/26",
+    "overall_rank": 1184498,
+    "region": "India",
+    "past": [
+     {
+      "s": "2024/25",
+      "pts": 1978,
+      "rank": 5739958
+     },
+     {
+      "s": "2025/26",
+      "pts": 2180,
+      "rank": 1128645
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "freehit",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 19,
+   "last_rank": 19,
+   "id": 5970777,
+   "team": "fpl_26_27",
+   "name": "Karan Chopra",
+   "total": 804,
+   "event_total": 31,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 59,
+     "total": 59,
+     "orank": 1987556,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 18
+    },
+    {
+     "gw": 2,
+     "net": 80,
+     "total": 139,
+     "orank": 3345863,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 14
+    },
+    {
+     "gw": 3,
+     "net": 47,
+     "total": 186,
+     "orank": 4044609,
+     "chip": "wildcard",
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 13
+    },
+    {
+     "gw": 4,
+     "net": 77,
+     "total": 263,
+     "orank": 3430081,
+     "chip": null,
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 15
+    },
+    {
+     "gw": 5,
+     "net": 48,
+     "total": 311,
+     "orank": 3440315,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 6,
+     "net": 78,
+     "total": 389,
+     "orank": 2243697,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 14
+    },
+    {
+     "gw": 7,
+     "net": 67,
+     "total": 456,
+     "orank": 2154292,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 6
+    },
+    {
+     "gw": 8,
+     "net": 45,
+     "total": 501,
+     "orank": 2218646,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "João Pedro",
+     "bench": 22
+    },
+    {
+     "gw": 9,
+     "net": 56,
+     "total": 557,
+     "orank": 2035818,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 29
+    },
+    {
+     "gw": 10,
+     "net": 58,
+     "total": 615,
+     "orank": 2132983,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 19
+    },
+    {
+     "gw": 11,
+     "net": 51,
+     "total": 666,
+     "orank": 1530219,
+     "chip": "bboost",
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 0
+    },
+    {
+     "gw": 12,
+     "net": 55,
+     "total": 721,
+     "orank": 1373015,
+     "chip": null,
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 15
+    },
+    {
+     "gw": 13,
+     "net": 52,
+     "total": 773,
+     "orank": 1269600,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 12
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 773,
+     "orank": 1269600,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 11,
+    "best_finish": 81907,
+    "best_season": "2020/21",
+    "overall_rank": 1290137,
+    "region": "India",
+    "past": [
+     {
+      "s": "2015/16",
+      "pts": 1761,
+      "rank": 1968214
+     },
+     {
+      "s": "2016/17",
+      "pts": 1668,
+      "rank": 2687978
+     },
+     {
+      "s": "2017/18",
+      "pts": 1999,
+      "rank": 1183830
+     },
+     {
+      "s": "2018/19",
+      "pts": 2218,
+      "rank": 212247
+     },
+     {
+      "s": "2019/20",
+      "pts": 1757,
+      "rank": 4749431
+     },
+     {
+      "s": "2020/21",
+      "pts": 2403,
+      "rank": 81907
+     },
+     {
+      "s": "2021/22",
+      "pts": 2030,
+      "rank": 2516257
+     },
+     {
+      "s": "2022/23",
+      "pts": 2273,
+      "rank": 1821863
+     },
+     {
+      "s": "2023/24",
+      "pts": 1927,
+      "rank": 5663461
+     },
+     {
+      "s": "2024/25",
+      "pts": 2136,
+      "rank": 3773777
+     },
+     {
+      "s": "2025/26",
+      "pts": 1505,
+      "rank": 11118394
      }
     ]
    },
@@ -4651,20 +4039,20 @@
    ]
   },
   {
-   "rank": 24,
-   "last_rank": 24,
-   "id": 20569,
-   "team": "Captn Magnifico",
-   "name": "Naman Agrawal",
-   "total": 742,
-   "event_total": 36,
+   "rank": 20,
+   "last_rank": 20,
+   "id": 5926399,
+   "team": "BattleBorn",
+   "name": "Aquib Razack",
+   "total": 801,
+   "event_total": 29,
    "prize": null,
    "series": [
     {
      "gw": 1,
-     "net": 66,
-     "total": 66,
-     "orank": 893714,
+     "net": 74,
+     "total": 74,
+     "orank": 279827,
      "chip": "bboost",
      "cap_pts": 4,
      "cap": "B.Fernandes",
@@ -4672,198 +4060,408 @@
     },
     {
      "gw": 2,
-     "net": 111,
+     "net": 103,
      "total": 177,
      "orank": 255722,
      "chip": null,
      "cap_pts": 46,
      "cap": "B.Fernandes",
-     "bench": 22
+     "bench": 23
     },
     {
      "gw": 3,
-     "net": 61,
-     "total": 238,
-     "orank": 110721,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Isak",
+     "net": 45,
+     "total": 222,
+     "orank": 544926,
+     "chip": "wildcard",
+     "cap_pts": 18,
+     "cap": "Haaland",
      "bench": 13
     },
     {
      "gw": 4,
-     "net": 62,
-     "total": 300,
-     "orank": 745361,
-     "chip": "3xc",
-     "cap_pts": 15,
+     "net": 92,
+     "total": 314,
+     "orank": 278598,
+     "chip": null,
+     "cap_pts": 10,
      "cap": "Palmer",
-     "bench": 13
+     "bench": 23
     },
     {
      "gw": 5,
-     "net": 27,
-     "total": 327,
-     "orank": 2099042,
+     "net": 40,
+     "total": 354,
+     "orank": 572645,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 19
+    },
+    {
+     "gw": 6,
+     "net": 77,
+     "total": 431,
+     "orank": 366004,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Saka",
+     "bench": 14
+    },
+    {
+     "gw": 7,
+     "net": 67,
+     "total": 498,
+     "orank": 440738,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 7
+    },
+    {
+     "gw": 8,
+     "net": 38,
+     "total": 536,
+     "orank": 688878,
+     "chip": null,
+     "cap_pts": -2,
+     "cap": "Palmer",
+     "bench": 11
+    },
+    {
+     "gw": 9,
+     "net": 58,
+     "total": 594,
+     "orank": 664912,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 33
+    },
+    {
+     "gw": 10,
+     "net": 58,
+     "total": 652,
+     "orank": 802919,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 7
+    },
+    {
+     "gw": 11,
+     "net": 30,
+     "total": 682,
+     "orank": 991699,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 23
+    },
+    {
+     "gw": 12,
+     "net": 44,
+     "total": 726,
+     "orank": 1206824,
+     "chip": null,
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 30
+    },
+    {
+     "gw": 13,
+     "net": 46,
+     "total": 772,
+     "orank": 1280539,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 5
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 772,
+     "orank": 1280539,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 13,
+    "best_finish": 71857,
+    "best_season": "2020/21",
+    "overall_rank": 1358597,
+    "region": "India",
+    "past": [
+     {
+      "s": "2012/13",
+      "pts": 248,
+      "rank": 2595509
+     },
+     {
+      "s": "2013/14",
+      "pts": 158,
+      "rank": 3199537
+     },
+     {
+      "s": "2014/15",
+      "pts": 1874,
+      "rank": 717909
+     },
+     {
+      "s": "2015/16",
+      "pts": 1788,
+      "rank": 1845961
+     },
+     {
+      "s": "2016/17",
+      "pts": 1633,
+      "rank": 2896780
+     },
+     {
+      "s": "2017/18",
+      "pts": 1910,
+      "rank": 1929447
+     },
+     {
+      "s": "2018/19",
+      "pts": 2106,
+      "rank": 794176
+     },
+     {
+      "s": "2020/21",
+      "pts": 2410,
+      "rank": 71857
+     },
+     {
+      "s": "2021/22",
+      "pts": 1981,
+      "rank": 2969974
+     },
+     {
+      "s": "2022/23",
+      "pts": 2238,
+      "rank": 2228040
+     },
+     {
+      "s": "2023/24",
+      "pts": 2483,
+      "rank": 105370
+     },
+     {
+      "s": "2024/25",
+      "pts": 2006,
+      "rank": 5429054
+     },
+     {
+      "s": "2025/26",
+      "pts": 2275,
+      "rank": 297407
+     }
+    ]
+   },
+   "chips_used": [
+    "bboost",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 21,
+   "last_rank": 18,
+   "id": 6023506,
+   "team": "sakalaka",
+   "name": "prateek gupta",
+   "total": 801,
+   "event_total": 28,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 29,
+     "total": 29,
+     "orank": 8566706,
      "chip": null,
      "cap_pts": 4,
      "cap": "B.Fernandes",
      "bench": 8
     },
     {
-     "gw": 6,
-     "net": 58,
-     "total": 385,
-     "orank": 2549625,
+     "gw": 2,
+     "net": 101,
+     "total": 130,
+     "orank": 4603574,
      "chip": null,
-     "cap_pts": 2,
+     "cap_pts": 46,
      "cap": "B.Fernandes",
-     "bench": 4
+     "bench": 16
     },
     {
-     "gw": 7,
-     "net": 42,
-     "total": 427,
-     "orank": 3960198,
+     "gw": 3,
+     "net": 48,
+     "total": 178,
+     "orank": 5141430,
      "chip": null,
-     "cap_pts": 4,
-     "cap": "Palmer",
-     "bench": 3
-    },
-    {
-     "gw": 8,
-     "net": 25,
-     "total": 452,
-     "orank": 5332765,
-     "chip": null,
-     "cap_pts": 0,
-     "cap": "João Pedro",
-     "bench": 2
-    },
-    {
-     "gw": 9,
-     "net": 71,
-     "total": 523,
-     "orank": 3865778,
-     "chip": "wildcard",
-     "cap_pts": 4,
+     "cap_pts": 18,
      "cap": "Haaland",
-     "bench": 10
+     "bench": 11
     },
     {
-     "gw": 10,
-     "net": 63,
-     "total": 586,
-     "orank": 3532517,
-     "chip": null,
-     "cap_pts": 16,
-     "cap": "Isak",
-     "bench": 25
+     "gw": 4,
+     "net": 69,
+     "total": 247,
+     "orank": 4982912,
+     "chip": "wildcard",
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 27
     },
     {
-     "gw": 11,
-     "net": 51,
-     "total": 637,
-     "orank": 2763116,
+     "gw": 5,
+     "net": 46,
+     "total": 293,
+     "orank": 5109269,
      "chip": null,
-     "cap_pts": 4,
+     "cap_pts": 12,
      "cap": "Haaland",
      "bench": 12
     },
     {
-     "gw": 12,
-     "net": 69,
-     "total": 706,
-     "orank": 1912595,
+     "gw": 6,
+     "net": 84,
+     "total": 377,
+     "orank": 3104076,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 23
+    },
+    {
+     "gw": 7,
+     "net": 74,
+     "total": 451,
+     "orank": 2431313,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 5
+    },
+    {
+     "gw": 8,
+     "net": 41,
+     "total": 492,
+     "orank": 2738231,
      "chip": null,
      "cap_pts": 16,
-     "cap": "Muharemović",
-     "bench": 21
+     "cap": "Haaland",
+     "bench": 16
+    },
+    {
+     "gw": 9,
+     "net": 61,
+     "total": 553,
+     "orank": 2217964,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 17
+    },
+    {
+     "gw": 10,
+     "net": 72,
+     "total": 625,
+     "orank": 1697158,
+     "chip": "freehit",
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 4
+    },
+    {
+     "gw": 11,
+     "net": 39,
+     "total": 664,
+     "orank": 1593370,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 12,
+     "net": 44,
+     "total": 708,
+     "orank": 1834597,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "N.Jackson",
+     "bench": 3
     },
     {
      "gw": 13,
-     "net": 36,
-     "total": 742,
-     "orank": 2375837,
+     "net": 65,
+     "total": 773,
+     "orank": 1257136,
+     "chip": "3xc",
+     "cap_pts": 24,
+     "cap": "Haaland",
+     "bench": 20
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 773,
+     "orank": 1257136,
      "chip": null,
-     "cap_pts": 4,
-     "cap": "Isak",
-     "bench": 10
+     "cap_pts": 2,
+     "cap": "N.Jackson",
+     "bench": 0
     }
    ],
    "career": {
-    "seasons": 10,
-    "best_finish": 15136,
-    "best_season": "2021/22",
-    "overall_rank": 2375829,
+    "seasons": 5,
+    "best_finish": 117338,
+    "best_season": "2025/26",
+    "overall_rank": 1362737,
     "region": "India",
     "past": [
      {
-      "s": "2016/17",
-      "pts": 1284,
-      "rank": 3979663
-     },
-     {
-      "s": "2017/18",
-      "pts": 1873,
-      "rank": 2234690
-     },
-     {
-      "s": "2018/19",
-      "pts": 1938,
-      "rank": 2639305
-     },
-     {
-      "s": "2019/20",
-      "pts": 2215,
-      "rank": 236838
-     },
-     {
-      "s": "2020/21",
-      "pts": 2463,
-      "rank": 22264
-     },
-     {
       "s": "2021/22",
-      "pts": 2609,
-      "rank": 15136
-     },
-     {
-      "s": "2022/23",
-      "pts": 2458,
-      "rank": 329247
+      "pts": 1711,
+      "rank": 5696751
      },
      {
       "s": "2023/24",
-      "pts": 2540,
-      "rank": 29202
+      "pts": 1858,
+      "rank": 6514040
      },
      {
       "s": "2024/25",
-      "pts": 2447,
-      "rank": 306974
+      "pts": 1911,
+      "rank": 6411589
      },
      {
       "s": "2025/26",
-      "pts": 2355,
-      "rank": 45077
+      "pts": 2320,
+      "rank": 117338
      }
     ]
    },
    "chips_used": [
     "3xc",
-    "bboost",
+    "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 25,
-   "last_rank": 26,
+   "rank": 22,
+   "last_rank": 25,
    "id": 4837220,
    "team": "FC Teetotallers",
    "name": "Rajit Das",
-   "total": 742,
-   "event_total": 53,
+   "total": 796,
+   "event_total": 54,
    "prize": null,
    "series": [
     {
@@ -4995,13 +4593,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 12
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 742,
+     "orank": 2391450,
+     "chip": "freehit",
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 6,
     "best_finish": 1615102,
     "best_season": "2024/25",
-    "overall_rank": 2391442,
+    "overall_rank": 1518212,
     "region": "India",
     "past": [
      {
@@ -5039,248 +4647,255 @@
    "chips_used": [
     "3xc",
     "bboost",
+    "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 26,
-   "last_rank": 25,
-   "id": 4688717,
-   "team": "Enzotic",
-   "name": "Abhishek Gupte",
-   "total": 738,
-   "event_total": 39,
+   "rank": 23,
+   "last_rank": 22,
+   "id": 3909562,
+   "team": "Goal Diggers FC",
+   "name": "Varun Khurana",
+   "total": 781,
+   "event_total": 30,
    "prize": null,
    "series": [
     {
      "gw": 1,
-     "net": 73,
-     "total": 73,
-     "orank": 344108,
+     "net": 44,
+     "total": 44,
+     "orank": 6124832,
      "chip": null,
-     "cap_pts": 16,
-     "cap": "Rogers",
-     "bench": 6
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 5
     },
     {
      "gw": 2,
-     "net": 90,
-     "total": 163,
-     "orank": 845574,
-     "chip": "bboost",
-     "cap_pts": 10,
-     "cap": "Rogers",
-     "bench": 0
+     "net": 107,
+     "total": 151,
+     "orank": 1938967,
+     "chip": null,
+     "cap_pts": 46,
+     "cap": "B.Fernandes",
+     "bench": 16
     },
     {
      "gw": 3,
-     "net": 55,
-     "total": 218,
-     "orank": 743639,
-     "chip": null,
-     "cap_pts": 26,
-     "cap": "Isak",
-     "bench": 23
+     "net": 56,
+     "total": 207,
+     "orank": 1609623,
+     "chip": "3xc",
+     "cap_pts": 27,
+     "cap": "Haaland",
+     "bench": 18
     },
     {
      "gw": 4,
-     "net": 69,
-     "total": 287,
-     "orank": 1433794,
-     "chip": null,
-     "cap_pts": 10,
-     "cap": "Palmer",
+     "net": 73,
+     "total": 280,
+     "orank": 1936996,
+     "chip": "freehit",
+     "cap_pts": 4,
+     "cap": "Isak",
      "bench": 6
     },
     {
      "gw": 5,
-     "net": 50,
-     "total": 337,
-     "orank": 1396886,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "Palmer",
-     "bench": 8
+     "net": 52,
+     "total": 332,
+     "orank": 1724545,
+     "chip": "wildcard",
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 14
     },
     {
      "gw": 6,
-     "net": 69,
-     "total": 406,
-     "orank": 1268749,
-     "chip": null,
-     "cap_pts": 4,
-     "cap": "King",
-     "bench": 17
+     "net": 80,
+     "total": 412,
+     "orank": 976197,
+     "chip": "bboost",
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 0
     },
     {
      "gw": 7,
-     "net": 35,
-     "total": 441,
-     "orank": 3065689,
+     "net": 65,
+     "total": 477,
+     "orank": 1116509,
      "chip": null,
-     "cap_pts": 4,
-     "cap": "King",
-     "bench": 9
+     "cap_pts": 26,
+     "cap": "Haaland",
+     "bench": 17
     },
     {
      "gw": 8,
-     "net": 23,
-     "total": 464,
-     "orank": 4560070,
-     "chip": "3xc",
-     "cap_pts": -3,
-     "cap": "Palmer",
-     "bench": 11
+     "net": 58,
+     "total": 535,
+     "orank": 722416,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 13
     },
     {
      "gw": 9,
-     "net": 73,
-     "total": 537,
-     "orank": 3061895,
-     "chip": "wildcard",
+     "net": 57,
+     "total": 592,
+     "orank": 716489,
+     "chip": null,
      "cap_pts": 4,
-     "cap": "Gibbs-White",
-     "bench": 18
+     "cap": "Haaland",
+     "bench": 16
     },
     {
      "gw": 10,
-     "net": 52,
-     "total": 589,
-     "orank": 3375671,
+     "net": 50,
+     "total": 642,
+     "orank": 1094027,
      "chip": null,
      "cap_pts": 4,
-     "cap": "Palmer",
-     "bench": 4
+     "cap": "Haaland",
+     "bench": 22
     },
     {
      "gw": 11,
-     "net": 49,
-     "total": 638,
-     "orank": 2718886,
+     "net": 29,
+     "total": 671,
+     "orank": 1345510,
      "chip": null,
      "cap_pts": 4,
-     "cap": "Palmer",
-     "bench": 9
+     "cap": "Haaland",
+     "bench": 12
     },
     {
      "gw": 12,
-     "net": 61,
-     "total": 699,
-     "orank": 2199801,
+     "net": 37,
+     "total": 708,
+     "orank": 1840408,
      "chip": null,
      "cap_pts": 4,
-     "cap": "Palmer",
-     "bench": 26
+     "cap": "N.Jackson",
+     "bench": 14
     },
     {
      "gw": 13,
-     "net": 39,
-     "total": 738,
-     "orank": 2553088,
+     "net": 43,
+     "total": 751,
+     "orank": 2017706,
      "chip": null,
      "cap_pts": 4,
-     "cap": "Palmer",
-     "bench": 14
+     "cap": "N.Jackson",
+     "bench": 1
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 751,
+     "orank": 2017706,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 15,
-    "best_finish": 37120,
-    "best_season": "2014/15",
-    "overall_rank": 2553078,
+    "best_finish": 410102,
+    "best_season": "2009/10",
+    "overall_rank": 2029573,
     "region": "India",
     "past": [
      {
-      "s": "2011/12",
-      "pts": 1240,
-      "rank": 2503889
+      "s": "2009/10",
+      "pts": 2007,
+      "rank": 410102
      },
      {
-      "s": "2012/13",
-      "pts": 1724,
-      "rank": 1334945
-     },
-     {
-      "s": "2013/14",
-      "pts": 1997,
-      "rank": 1051701
+      "s": "2010/11",
+      "pts": 436,
+      "rank": 2410553
      },
      {
       "s": "2014/15",
-      "pts": 2123,
-      "rank": 37120
+      "pts": 1618,
+      "rank": 2018117
      },
      {
       "s": "2015/16",
-      "pts": 1760,
-      "rank": 1974748
+      "pts": 1876,
+      "rank": 1373047
      },
      {
       "s": "2016/17",
-      "pts": 2172,
-      "rank": 100168
+      "pts": 1871,
+      "rank": 1353593
      },
      {
       "s": "2017/18",
-      "pts": 2040,
-      "rank": 871688
+      "pts": 2023,
+      "rank": 997568
      },
      {
       "s": "2018/19",
-      "pts": 1980,
-      "rank": 2130814
+      "pts": 1952,
+      "rank": 2469798
      },
      {
       "s": "2019/20",
-      "pts": 2188,
-      "rank": 347565
+      "pts": 2086,
+      "rank": 1028638
      },
      {
       "s": "2020/21",
-      "pts": 2165,
-      "rank": 1162975
+      "pts": 1830,
+      "rank": 4232200
      },
      {
       "s": "2021/22",
-      "pts": 2367,
-      "rank": 405257
+      "pts": 2249,
+      "rank": 909717
      },
      {
       "s": "2022/23",
-      "pts": 2193,
-      "rank": 2790842
+      "pts": 2345,
+      "rank": 1090210
      },
      {
       "s": "2023/24",
-      "pts": 2223,
-      "rank": 1887107
+      "pts": 2175,
+      "rank": 2517841
      },
      {
       "s": "2024/25",
-      "pts": 2147,
-      "rank": 3619693
+      "pts": 2185,
+      "rank": 3071061
      },
      {
       "s": "2025/26",
-      "pts": 2038,
-      "rank": 3349378
+      "pts": 1930,
+      "rank": 5360778
      }
     ]
    },
    "chips_used": [
     "3xc",
     "bboost",
+    "freehit",
     "wildcard"
    ]
   },
   {
-   "rank": 27,
+   "rank": 24,
    "last_rank": 27,
    "id": 2424090,
    "team": "Cold Palmer",
    "name": "Shivanshu Madan",
-   "total": 719,
-   "event_total": 43,
+   "total": 775,
+   "event_total": 56,
    "prize": null,
    "series": [
     {
@@ -5412,13 +5027,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 4
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 719,
+     "orank": 3414638,
+     "chip": "freehit",
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 6,
     "best_finish": 31543,
     "best_season": "2022/23",
-    "overall_rank": 3414622,
+    "overall_rank": 2254268,
     "region": "USA",
     "past": [
      {
@@ -5455,6 +5080,659 @@
    },
    "chips_used": [
     "3xc",
+    "freehit",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 25,
+   "last_rank": 26,
+   "id": 4688717,
+   "team": "Enzotic",
+   "name": "Abhishek Gupte",
+   "total": 769,
+   "event_total": 31,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 73,
+     "total": 73,
+     "orank": 344108,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Rogers",
+     "bench": 6
+    },
+    {
+     "gw": 2,
+     "net": 90,
+     "total": 163,
+     "orank": 845574,
+     "chip": "bboost",
+     "cap_pts": 10,
+     "cap": "Rogers",
+     "bench": 0
+    },
+    {
+     "gw": 3,
+     "net": 55,
+     "total": 218,
+     "orank": 743639,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Isak",
+     "bench": 23
+    },
+    {
+     "gw": 4,
+     "net": 69,
+     "total": 287,
+     "orank": 1433794,
+     "chip": null,
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 6
+    },
+    {
+     "gw": 5,
+     "net": 50,
+     "total": 337,
+     "orank": 1396886,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Palmer",
+     "bench": 8
+    },
+    {
+     "gw": 6,
+     "net": 69,
+     "total": 406,
+     "orank": 1268749,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "King",
+     "bench": 17
+    },
+    {
+     "gw": 7,
+     "net": 35,
+     "total": 441,
+     "orank": 3065689,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "King",
+     "bench": 9
+    },
+    {
+     "gw": 8,
+     "net": 23,
+     "total": 464,
+     "orank": 4560070,
+     "chip": "3xc",
+     "cap_pts": -3,
+     "cap": "Palmer",
+     "bench": 11
+    },
+    {
+     "gw": 9,
+     "net": 73,
+     "total": 537,
+     "orank": 3061895,
+     "chip": "wildcard",
+     "cap_pts": 4,
+     "cap": "Gibbs-White",
+     "bench": 18
+    },
+    {
+     "gw": 10,
+     "net": 52,
+     "total": 589,
+     "orank": 3375671,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Palmer",
+     "bench": 4
+    },
+    {
+     "gw": 11,
+     "net": 49,
+     "total": 638,
+     "orank": 2718886,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Palmer",
+     "bench": 9
+    },
+    {
+     "gw": 12,
+     "net": 61,
+     "total": 699,
+     "orank": 2199801,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Palmer",
+     "bench": 26
+    },
+    {
+     "gw": 13,
+     "net": 39,
+     "total": 738,
+     "orank": 2553088,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Palmer",
+     "bench": 14
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 738,
+     "orank": 2553088,
+     "chip": null,
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 15,
+    "best_finish": 37120,
+    "best_season": "2014/15",
+    "overall_rank": 2487746,
+    "region": "India",
+    "past": [
+     {
+      "s": "2011/12",
+      "pts": 1240,
+      "rank": 2503889
+     },
+     {
+      "s": "2012/13",
+      "pts": 1724,
+      "rank": 1334945
+     },
+     {
+      "s": "2013/14",
+      "pts": 1997,
+      "rank": 1051701
+     },
+     {
+      "s": "2014/15",
+      "pts": 2123,
+      "rank": 37120
+     },
+     {
+      "s": "2015/16",
+      "pts": 1760,
+      "rank": 1974748
+     },
+     {
+      "s": "2016/17",
+      "pts": 2172,
+      "rank": 100168
+     },
+     {
+      "s": "2017/18",
+      "pts": 2040,
+      "rank": 871688
+     },
+     {
+      "s": "2018/19",
+      "pts": 1980,
+      "rank": 2130814
+     },
+     {
+      "s": "2019/20",
+      "pts": 2188,
+      "rank": 347565
+     },
+     {
+      "s": "2020/21",
+      "pts": 2165,
+      "rank": 1162975
+     },
+     {
+      "s": "2021/22",
+      "pts": 2367,
+      "rank": 405257
+     },
+     {
+      "s": "2022/23",
+      "pts": 2193,
+      "rank": 2790842
+     },
+     {
+      "s": "2023/24",
+      "pts": 2223,
+      "rank": 1887107
+     },
+     {
+      "s": "2024/25",
+      "pts": 2147,
+      "rank": 3619693
+     },
+     {
+      "s": "2025/26",
+      "pts": 2038,
+      "rank": 3349378
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "bboost",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 26,
+   "last_rank": 24,
+   "id": 20569,
+   "team": "Captn Magnifico",
+   "name": "Naman Agrawal",
+   "total": 763,
+   "event_total": 21,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 66,
+     "total": 66,
+     "orank": 893714,
+     "chip": "bboost",
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 0
+    },
+    {
+     "gw": 2,
+     "net": 111,
+     "total": 177,
+     "orank": 255722,
+     "chip": null,
+     "cap_pts": 46,
+     "cap": "B.Fernandes",
+     "bench": 22
+    },
+    {
+     "gw": 3,
+     "net": 61,
+     "total": 238,
+     "orank": 110721,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Isak",
+     "bench": 13
+    },
+    {
+     "gw": 4,
+     "net": 62,
+     "total": 300,
+     "orank": 745361,
+     "chip": "3xc",
+     "cap_pts": 15,
+     "cap": "Palmer",
+     "bench": 13
+    },
+    {
+     "gw": 5,
+     "net": 27,
+     "total": 327,
+     "orank": 2099042,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 8
+    },
+    {
+     "gw": 6,
+     "net": 58,
+     "total": 385,
+     "orank": 2549625,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "B.Fernandes",
+     "bench": 4
+    },
+    {
+     "gw": 7,
+     "net": 42,
+     "total": 427,
+     "orank": 3960198,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Palmer",
+     "bench": 3
+    },
+    {
+     "gw": 8,
+     "net": 25,
+     "total": 452,
+     "orank": 5332765,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "João Pedro",
+     "bench": 2
+    },
+    {
+     "gw": 9,
+     "net": 71,
+     "total": 523,
+     "orank": 3865778,
+     "chip": "wildcard",
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 10
+    },
+    {
+     "gw": 10,
+     "net": 63,
+     "total": 586,
+     "orank": 3532517,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Isak",
+     "bench": 25
+    },
+    {
+     "gw": 11,
+     "net": 51,
+     "total": 637,
+     "orank": 2763116,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 12
+    },
+    {
+     "gw": 12,
+     "net": 69,
+     "total": 706,
+     "orank": 1912595,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Muharemović",
+     "bench": 21
+    },
+    {
+     "gw": 13,
+     "net": 36,
+     "total": 742,
+     "orank": 2375837,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 10
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 742,
+     "orank": 2375837,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Silva",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 10,
+    "best_finish": 15136,
+    "best_season": "2021/22",
+    "overall_rank": 2729191,
+    "region": "India",
+    "past": [
+     {
+      "s": "2016/17",
+      "pts": 1284,
+      "rank": 3979663
+     },
+     {
+      "s": "2017/18",
+      "pts": 1873,
+      "rank": 2234690
+     },
+     {
+      "s": "2018/19",
+      "pts": 1938,
+      "rank": 2639305
+     },
+     {
+      "s": "2019/20",
+      "pts": 2215,
+      "rank": 236838
+     },
+     {
+      "s": "2020/21",
+      "pts": 2463,
+      "rank": 22264
+     },
+     {
+      "s": "2021/22",
+      "pts": 2609,
+      "rank": 15136
+     },
+     {
+      "s": "2022/23",
+      "pts": 2458,
+      "rank": 329247
+     },
+     {
+      "s": "2023/24",
+      "pts": 2540,
+      "rank": 29202
+     },
+     {
+      "s": "2024/25",
+      "pts": 2447,
+      "rank": 306974
+     },
+     {
+      "s": "2025/26",
+      "pts": 2355,
+      "rank": 45077
+     }
+    ]
+   },
+   "chips_used": [
+    "3xc",
+    "bboost",
+    "wildcard"
+   ]
+  },
+  {
+   "rank": 27,
+   "last_rank": 23,
+   "id": 2354537,
+   "team": "MaSalah",
+   "name": "Raveesh Kalra",
+   "total": 761,
+   "event_total": 16,
+   "prize": null,
+   "series": [
+    {
+     "gw": 1,
+     "net": 63,
+     "total": 63,
+     "orank": 1282717,
+     "chip": "bboost",
+     "cap_pts": 4,
+     "cap": "B.Fernandes",
+     "bench": 0
+    },
+    {
+     "gw": 2,
+     "net": 109,
+     "total": 172,
+     "orank": 404244,
+     "chip": null,
+     "cap_pts": 46,
+     "cap": "B.Fernandes",
+     "bench": 26
+    },
+    {
+     "gw": 3,
+     "net": 47,
+     "total": 219,
+     "orank": 717233,
+     "chip": null,
+     "cap_pts": 18,
+     "cap": "Haaland",
+     "bench": 15
+    },
+    {
+     "gw": 4,
+     "net": 70,
+     "total": 289,
+     "orank": 1306162,
+     "chip": "wildcard",
+     "cap_pts": 10,
+     "cap": "Palmer",
+     "bench": 22
+    },
+    {
+     "gw": 5,
+     "net": 51,
+     "total": 340,
+     "orank": 1218344,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Haaland",
+     "bench": 15
+    },
+    {
+     "gw": 6,
+     "net": 68,
+     "total": 408,
+     "orank": 1161332,
+     "chip": null,
+     "cap_pts": 18,
+     "cap": "Calafiori",
+     "bench": 5
+    },
+    {
+     "gw": 7,
+     "net": 54,
+     "total": 462,
+     "orank": 1812913,
+     "chip": null,
+     "cap_pts": 12,
+     "cap": "Calafiori",
+     "bench": 10
+    },
+    {
+     "gw": 8,
+     "net": 62,
+     "total": 524,
+     "orank": 1103732,
+     "chip": null,
+     "cap_pts": 16,
+     "cap": "Haaland",
+     "bench": 4
+    },
+    {
+     "gw": 9,
+     "net": 50,
+     "total": 574,
+     "orank": 1291707,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 8
+    },
+    {
+     "gw": 10,
+     "net": 42,
+     "total": 616,
+     "orank": 2066590,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 16
+    },
+    {
+     "gw": 11,
+     "net": 37,
+     "total": 653,
+     "orank": 2046669,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Haaland",
+     "bench": 11
+    },
+    {
+     "gw": 12,
+     "net": 56,
+     "total": 709,
+     "orank": 1808671,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 14
+    },
+    {
+     "gw": 13,
+     "net": 36,
+     "total": 745,
+     "orank": 2267513,
+     "chip": null,
+     "cap_pts": 4,
+     "cap": "Isak",
+     "bench": 0
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 745,
+     "orank": 2267513,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
+    }
+   ],
+   "career": {
+    "seasons": 6,
+    "best_finish": 8917,
+    "best_season": "2021/22",
+    "overall_rank": 2821497,
+    "region": "India",
+    "past": [
+     {
+      "s": "2020/21",
+      "pts": 2459,
+      "rank": 24437
+     },
+     {
+      "s": "2021/22",
+      "pts": 2630,
+      "rank": 8917
+     },
+     {
+      "s": "2022/23",
+      "pts": 2469,
+      "rank": 280750
+     },
+     {
+      "s": "2023/24",
+      "pts": 2419,
+      "rank": 285208
+     },
+     {
+      "s": "2024/25",
+      "pts": 2192,
+      "rank": 2964047
+     },
+     {
+      "s": "2025/26",
+      "pts": 1698,
+      "rank": 9146930
+     }
+    ]
+   },
+   "chips_used": [
+    "bboost",
     "wildcard"
    ]
   },
@@ -5464,8 +5742,8 @@
    "id": 3330149,
    "team": "Amad Aura",
    "name": "Karan Khanna",
-   "total": 703,
-   "event_total": 33,
+   "total": 750,
+   "event_total": 47,
    "prize": null,
    "series": [
     {
@@ -5597,13 +5875,23 @@
      "cap_pts": 2,
      "cap": "B.Fernandes",
      "bench": 10
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 703,
+     "orank": 4157263,
+     "chip": null,
+     "cap_pts": 32,
+     "cap": "B.Fernandes",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 7,
     "best_finish": 453230,
     "best_season": "2019/20",
-    "overall_rank": 4157250,
+    "overall_rank": 3287670,
     "region": "India",
     "past": [
      {
@@ -5655,8 +5943,8 @@
    "id": 5565611,
    "team": "Slumber FC",
    "name": "Dean Jenkins",
-   "total": 677,
-   "event_total": 44,
+   "total": 716,
+   "event_total": 39,
    "prize": null,
    "series": [
     {
@@ -5788,13 +6076,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 3
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 677,
+     "orank": 5405788,
+     "chip": null,
+     "cap_pts": 26,
+     "cap": "Calvert-Lewin",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 5,
     "best_finish": 676529,
     "best_season": "2025/26",
-    "overall_rank": 5405768,
+    "overall_rank": 4857899,
     "region": "England",
     "past": [
      {
@@ -5830,8 +6128,8 @@
    "id": 4993853,
    "team": "Redsbay",
    "name": "Nilay jain",
-   "total": 666,
-   "event_total": 39,
+   "total": 679,
+   "event_total": 21,
    "prize": null,
    "series": [
     {
@@ -5963,13 +6261,23 @@
      "cap_pts": 16,
      "cap": "Haaland",
      "bench": 8
+    },
+    {
+     "gw": 14,
+     "net": -8,
+     "total": 658,
+     "orank": 5902460,
+     "chip": null,
+     "cap_pts": 2,
+     "cap": "Haaland",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 1,
     "best_finish": 4884220,
     "best_season": "2025/26",
-    "overall_rank": 5902435,
+    "overall_rank": 6469473,
     "region": "India",
     "past": [
      {
@@ -5989,8 +6297,8 @@
    "id": 6514976,
    "team": "Invincibles",
    "name": "Pranav Thomas",
-   "total": 604,
-   "event_total": 50,
+   "total": 611,
+   "event_total": 7,
    "prize": null,
    "series": [
     {
@@ -6122,13 +6430,23 @@
      "cap_pts": 0,
      "cap": "João Pedro",
      "bench": 2
+    },
+    {
+     "gw": 14,
+     "net": 0,
+     "total": 604,
+     "orank": 8157673,
+     "chip": null,
+     "cap_pts": 0,
+     "cap": "João Pedro",
+     "bench": 0
     }
    ],
    "career": {
     "seasons": 0,
     "best_finish": null,
     "best_season": null,
-    "overall_rank": 8157626,
+    "overall_rank": 8631232,
     "region": "USA",
     "past": []
    },
@@ -6541,7 +6859,7 @@
     13,
     14
    ],
-   "status": "live",
+   "status": "complete",
    "seed": 73788827649726,
    "groups": [
     {
@@ -6913,11 +7231,11 @@
     "final": {
      "a": "Old Reijnders Nagar",
      "b": "ShakeNBake",
-     "sa": null,
-     "sb": null,
-     "win": null
+     "sa": 0,
+     "sb": 0,
+     "win": "Old Reijnders Nagar"
     },
-    "champion": null
+    "champion": "Old Reijnders Nagar"
    }
   },
   {
@@ -6999,73 +7317,73 @@
     "id": 1362641,
     "team": "Carrick Janta Party",
     "name": "Pranshul Jain",
-    "pts": 195
+    "pts": 227
    },
    {
     "id": 374875,
     "team": "Fluente in Football",
     "name": "Yash Beohar",
-    "pts": 191
-   },
-   {
-    "id": 3323226,
-    "team": "ItDzntMata",
-    "name": "Danish Javed",
-    "pts": 187
-   },
-   {
-    "id": 6023506,
-    "team": "sakalaka",
-    "name": "prateek gupta",
-    "pts": 184
-   },
-   {
-    "id": 1301167,
-    "team": "Cment_mixers",
-    "name": "Deepankar Sachdeva",
-    "pts": 177
+    "pts": 223
    },
    {
     "id": 2424090,
     "team": "Cold Palmer",
     "name": "Shivanshu Madan",
-    "pts": 177
+    "pts": 203
    },
    {
-    "id": 4993853,
-    "team": "Redsbay",
-    "name": "Nilay jain",
-    "pts": 172
-   },
-   {
-    "id": 9695,
-    "team": "His Name is Diogo",
-    "name": "Aditya Vaidya",
-    "pts": 171
+    "id": 4795345,
+    "team": "Malisahi Randuas",
+    "name": "Parakh Tripathy",
+    "pts": 195
    },
    {
     "id": 4837220,
     "team": "FC Teetotallers",
     "name": "Rajit Das",
-    "pts": 169
+    "pts": 195
    },
    {
-    "id": 3909562,
-    "team": "Goal Diggers FC",
-    "name": "Varun Khurana",
-    "pts": 167
+    "id": 3323226,
+    "team": "ItDzntMata",
+    "name": "Danish Javed",
+    "pts": 189
    },
    {
-    "id": 5582398,
-    "team": "Southall United",
-    "name": "Rohan Agrawal",
-    "pts": 166
+    "id": 427154,
+    "team": "KingOfKings Fc",
+    "name": "Abhiraj Singh",
+    "pts": 188
    },
    {
-    "id": 256447,
-    "team": "Fiery Raiders",
-    "name": "Anish Joshi",
-    "pts": 164
+    "id": 6023506,
+    "team": "sakalaka",
+    "name": "prateek gupta",
+    "pts": 186
+   },
+   {
+    "id": 1086057,
+    "team": "ShakeNBake",
+    "name": "Arshaq Razack",
+    "pts": 183
+   },
+   {
+    "id": 3181909,
+    "team": "Mishra's 13",
+    "name": "Aparnesh Mishra",
+    "pts": 183
+   },
+   {
+    "id": 1301167,
+    "team": "Cment_mixers",
+    "name": "Deepankar Sachdeva",
+    "pts": 179
+   },
+   {
+    "id": 3330149,
+    "team": "Amad Aura",
+    "name": "Karan Khanna",
+    "pts": 179
    }
   ],
   "arrows": [
@@ -7084,6 +7402,13 @@
     "improvement": 4631197
    },
    {
+    "id": 1086057,
+    "team": "ShakeNBake",
+    "name": "Arshaq Razack",
+    "n": 9,
+    "improvement": 1577684
+   },
+   {
     "id": 6023506,
     "team": "sakalaka",
     "name": "prateek gupta",
@@ -7096,13 +7421,6 @@
     "name": "Deepankar Sachdeva",
     "n": 7,
     "improvement": 7177348
-   },
-   {
-    "id": 46711,
-    "team": "Xa bing chilling",
-    "name": "Satweek Nayak",
-    "n": 7,
-    "improvement": 6929198
    },
    {
     "id": 4837220,
