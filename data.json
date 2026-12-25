@@ -19,7 +19,7 @@
    "total": 31
   },
   "updated": "",
-  "updated_iso": "2026-12-25T05:37:21Z"
+  "updated_iso": "2026-12-25T13:28:52Z"
  },
  "standings": [
   {
@@ -3688,7 +3688,7 @@
     "seasons": 11,
     "best_finish": 15288,
     "best_season": "2020/21",
-    "overall_rank": 1103760,
+    "overall_rank": 1103761,
     "region": "India",
     "past": [
      {
@@ -3930,7 +3930,7 @@
     "seasons": 9,
     "best_finish": 486041,
     "best_season": "2024/25",
-    "overall_rank": 1106699,
+    "overall_rank": 1106700,
     "region": "India",
     "past": [
      {
@@ -4162,7 +4162,7 @@
     "seasons": 13,
     "best_finish": 71857,
     "best_season": "2020/21",
-    "overall_rank": 1171202,
+    "overall_rank": 1171203,
     "region": "India",
     "past": [
      {
@@ -6677,7 +6677,7 @@
     "seasons": 5,
     "best_finish": 676529,
     "best_season": "2025/26",
-    "overall_rank": 4215907,
+    "overall_rank": 4215903,
     "region": "England",
     "past": [
      {
@@ -6883,7 +6883,7 @@
     "seasons": 1,
     "best_finish": 4884220,
     "best_season": "2025/26",
-    "overall_rank": 5513794,
+    "overall_rank": 5513792,
     "region": "India",
     "past": [
      {
@@ -7073,7 +7073,7 @@
     "seasons": 0,
     "best_finish": null,
     "best_season": null,
-    "overall_rank": 9532137,
+    "overall_rank": 9532129,
     "region": "USA",
     "past": []
    },
