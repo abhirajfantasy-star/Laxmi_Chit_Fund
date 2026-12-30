@@ -19,7 +19,7 @@
    "total": 31
   },
   "updated": "",
-  "updated_iso": "2026-12-29T23:22:51Z"
+  "updated_iso": "2026-12-30T05:54:25Z"
  },
  "standings": [
   {
@@ -204,9 +204,9 @@
     },
     {
      "gw": 18,
-     "net": 0,
-     "total": 1155,
-     "orank": 15223,
+     "net": 21,
+     "total": 1176,
+     "orank": 14231,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -448,7 +448,7 @@
      "gw": 18,
      "net": 18,
      "total": 1166,
-     "orank": 23591,
+     "orank": 26405,
      "chip": null,
      "cap_pts": 0,
      "cap": "B.Fernandes",
@@ -703,13 +703,13 @@
     },
     {
      "gw": 18,
-     "net": 0,
-     "total": 1130,
-     "orank": 60866,
+     "net": 25,
+     "total": 1155,
+     "orank": 46134,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 0
+     "bench": 4
     }
    ],
    "career": {
@@ -919,13 +919,13 @@
     },
     {
      "gw": 18,
-     "net": 0,
-     "total": 1115,
-     "orank": 121391,
+     "net": 17,
+     "total": 1132,
+     "orank": 130849,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 0
+     "bench": 8
     }
    ],
    "career": {
@@ -1178,7 +1178,7 @@
      "gw": 18,
      "net": 14,
      "total": 1102,
-     "orank": 327470,
+     "orank": 373195,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -1189,7 +1189,7 @@
     "seasons": 13,
     "best_finish": 60517,
     "best_season": "2015/16",
-    "overall_rank": 373195,
+    "overall_rank": 373196,
     "region": "India",
     "past": [
      {
@@ -1445,7 +1445,7 @@
      "gw": 18,
      "net": 14,
      "total": 1100,
-     "orank": 354645,
+     "orank": 398389,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -1717,7 +1717,7 @@
      "gw": 18,
      "net": 22,
      "total": 1096,
-     "orank": 500156,
+     "orank": 445331,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -1974,7 +1974,7 @@
      "gw": 18,
      "net": 11,
      "total": 1085,
-     "orank": 501116,
+     "orank": 599525,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -1985,7 +1985,7 @@
     "seasons": 9,
     "best_finish": 334016,
     "best_season": "2020/21",
-    "overall_rank": 599525,
+    "overall_rank": 599524,
     "region": "India",
     "past": [
      {
@@ -2231,7 +2231,7 @@
     "seasons": 15,
     "best_finish": 6474,
     "best_season": "2025/26",
-    "overall_rank": 619201,
+    "overall_rank": 619200,
     "region": "India",
     "past": [
      {
@@ -2501,7 +2501,7 @@
      "gw": 18,
      "net": 26,
      "total": 1083,
-     "orank": 784119,
+     "orank": 632554,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -2512,7 +2512,7 @@
     "seasons": 10,
     "best_finish": 30971,
     "best_season": "2018/19",
-    "overall_rank": 632554,
+    "overall_rank": 632552,
     "region": "India",
     "past": [
      {
@@ -2753,7 +2753,7 @@
      "gw": 18,
      "net": 20,
      "total": 1081,
-     "orank": 708939,
+     "orank": 663579,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -2764,7 +2764,7 @@
     "seasons": 9,
     "best_finish": 182900,
     "best_season": "2025/26",
-    "overall_rank": 663579,
+    "overall_rank": 663577,
     "region": "India",
     "past": [
      {
@@ -3242,7 +3242,7 @@
     "seasons": 14,
     "best_finish": 281617,
     "best_season": "2019/20",
-    "overall_rank": 779123,
+    "overall_rank": 779122,
     "region": "India",
     "past": [
      {
@@ -3505,20 +3505,20 @@
     },
     {
      "gw": 18,
-     "net": 0,
-     "total": 1060,
-     "orank": 728925,
+     "net": 14,
+     "total": 1074,
+     "orank": 790507,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
-     "bench": 0
+     "bench": 10
     }
    ],
    "career": {
     "seasons": 5,
     "best_finish": 117338,
     "best_season": "2025/26",
-    "overall_rank": 790507,
+    "overall_rank": 790506,
     "region": "India",
     "past": [
      {
@@ -3734,7 +3734,7 @@
      "gw": 18,
      "net": 15,
      "total": 1069,
-     "orank": 835336,
+     "orank": 879463,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -3745,7 +3745,7 @@
     "seasons": 13,
     "best_finish": 71857,
     "best_season": "2020/21",
-    "overall_rank": 879463,
+    "overall_rank": 879462,
     "region": "India",
     "past": [
      {
@@ -4004,7 +4004,7 @@
      "gw": 18,
      "net": 19,
      "total": 1068,
-     "orank": 948170,
+     "orank": 906784,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -4015,7 +4015,7 @@
     "seasons": 11,
     "best_finish": 15288,
     "best_season": "2020/21",
-    "overall_rank": 906784,
+    "overall_rank": 906783,
     "region": "India",
     "past": [
      {
@@ -4266,7 +4266,7 @@
      "gw": 18,
      "net": 14,
      "total": 1067,
-     "orank": 861369,
+     "orank": 924220,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -4497,7 +4497,7 @@
      "gw": 18,
      "net": 11,
      "total": 1059,
-     "orank": 973125,
+     "orank": 1103969,
      "chip": "freehit",
      "cap_pts": 4,
      "cap": "Haaland",
@@ -4508,7 +4508,7 @@
     "seasons": 11,
     "best_finish": 81907,
     "best_season": "2020/21",
-    "overall_rank": 1103969,
+    "overall_rank": 1103968,
     "region": "India",
     "past": [
      {
@@ -4758,7 +4758,7 @@
      "gw": 18,
      "net": 25,
      "total": 1051,
-     "orank": 1496662,
+     "orank": 1287723,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -4769,7 +4769,7 @@
     "seasons": 6,
     "best_finish": 1615102,
     "best_season": "2024/25",
-    "overall_rank": 1287723,
+    "overall_rank": 1287722,
     "region": "India",
     "past": [
      {
@@ -4995,7 +4995,7 @@
      "gw": 18,
      "net": 14,
      "total": 1047,
-     "orank": 1313783,
+     "orank": 1384929,
      "chip": null,
      "cap_pts": 0,
      "cap": "Barnes",
@@ -5006,7 +5006,7 @@
     "seasons": 9,
     "best_finish": 486041,
     "best_season": "2024/25",
-    "overall_rank": 1384929,
+    "overall_rank": 1384927,
     "region": "India",
     "past": [
      {
@@ -5247,7 +5247,7 @@
      "gw": 18,
      "net": 17,
      "total": 1045,
-     "orank": 1443071,
+     "orank": 1437095,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -5509,7 +5509,7 @@
      "gw": 18,
      "net": 20,
      "total": 1021,
-     "orank": 2258840,
+     "orank": 2150396,
      "chip": "bboost",
      "cap_pts": 4,
      "cap": "Haaland",
@@ -5726,7 +5726,7 @@
      "gw": 18,
      "net": 11,
      "total": 1017,
-     "orank": 2082586,
+     "orank": 2258072,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -5737,7 +5737,7 @@
     "seasons": 15,
     "best_finish": 410102,
     "best_season": "2009/10",
-    "overall_rank": 2258072,
+    "overall_rank": 2258073,
     "region": "India",
     "past": [
      {
@@ -6014,7 +6014,7 @@
     "seasons": 6,
     "best_finish": 31543,
     "best_season": "2022/23",
-    "overall_rank": 2293452,
+    "overall_rank": 2293453,
     "region": "USA",
     "past": [
      {
@@ -6240,7 +6240,7 @@
      "gw": 18,
      "net": 10,
      "total": 990,
-     "orank": 2948205,
+     "orank": 3172837,
      "chip": "freehit",
      "cap_pts": 0,
      "cap": "B.Fernandes",
@@ -6251,7 +6251,7 @@
     "seasons": 10,
     "best_finish": 15136,
     "best_season": "2021/22",
-    "overall_rank": 3172837,
+    "overall_rank": 3172843,
     "region": "India",
     "past": [
      {
@@ -6497,7 +6497,7 @@
      "gw": 18,
      "net": 10,
      "total": 988,
-     "orank": 3021892,
+     "orank": 3253192,
      "chip": null,
      "cap_pts": 0,
      "cap": "Palmer",
@@ -6508,7 +6508,7 @@
     "seasons": 15,
     "best_finish": 37120,
     "best_season": "2014/15",
-    "overall_rank": 3253192,
+    "overall_rank": 3253197,
     "region": "India",
     "past": [
      {
@@ -6778,7 +6778,7 @@
      "gw": 18,
      "net": 14,
      "total": 983,
-     "orank": 3341017,
+     "orank": 3421932,
      "chip": "freehit",
      "cap_pts": 0,
      "cap": "B.Fernandes",
@@ -6789,7 +6789,7 @@
     "seasons": 6,
     "best_finish": 8917,
     "best_season": "2021/22",
-    "overall_rank": 3421932,
+    "overall_rank": 3421939,
     "region": "India",
     "past": [
      {
@@ -7026,7 +7026,7 @@
     "seasons": 7,
     "best_finish": 453230,
     "best_season": "2019/20",
-    "overall_rank": 3847208,
+    "overall_rank": 3847209,
     "region": "India",
     "past": [
      {
@@ -7256,7 +7256,7 @@
      "gw": 18,
      "net": 16,
      "total": 943,
-     "orank": 4871453,
+     "orank": 4864083,
      "chip": null,
      "cap_pts": 4,
      "cap": "Haaland",
@@ -7267,7 +7267,7 @@
     "seasons": 5,
     "best_finish": 676529,
     "best_season": "2025/26",
-    "overall_rank": 4864083,
+    "overall_rank": 4864098,
     "region": "England",
     "past": [
      {
@@ -7483,7 +7483,7 @@
      "gw": 18,
      "net": 14,
      "total": 918,
-     "orank": 5671887,
+     "orank": 5716046,
      "chip": "3xc",
      "cap_pts": 6,
      "cap": "Haaland",
@@ -7494,7 +7494,7 @@
     "seasons": 1,
     "best_finish": 4884220,
     "best_season": "2025/26",
-    "overall_rank": 5716046,
+    "overall_rank": 5716053,
     "region": "India",
     "past": [
      {
@@ -7692,20 +7692,20 @@
     },
     {
      "gw": 18,
-     "net": 0,
-     "total": 757,
-     "orank": 9268888,
+     "net": 5,
+     "total": 762,
+     "orank": 9395473,
      "chip": null,
      "cap_pts": 0,
      "cap": "João Pedro",
-     "bench": 0
+     "bench": 1
     }
    ],
    "career": {
     "seasons": 0,
     "best_finish": null,
     "best_season": null,
-    "overall_rank": 9395473,
+    "overall_rank": 9395483,
     "region": "USA",
     "past": []
    },
@@ -8851,16 +8851,16 @@
      {
       "a": "sakalaka",
       "b": "BattleBorn",
-      "sa": 0,
+      "sa": 14,
       "sb": 15,
       "win": "BattleBorn"
      },
      {
       "a": "Onside Offside",
       "b": "fpl_26_27",
-      "sa": 0,
+      "sa": 25,
       "sb": 11,
-      "win": "fpl_26_27"
+      "win": "Onside Offside"
      }
     ],
     "sf": [
@@ -8873,7 +8873,7 @@
      },
      {
       "a": "BattleBorn",
-      "b": "fpl_26_27",
+      "b": "Onside Offside",
       "sa": null,
       "sb": null,
       "win": null
